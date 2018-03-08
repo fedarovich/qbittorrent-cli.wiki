@@ -1,0 +1,30 @@
+# qBittorrent CLI packages
+
+qBittorrent CLI is a cross-platform application created using .Net Core 2.0, thus it can run on any platform .Net Core supports.
+
+There are two kind of packages: platform-specific and platform-agnostic.
+
+## Platform-specific packages
+Platform-specific packages are compiled to be used on the certain platforms without the need to install .Net Core runtime. It is recommended to use a platform-specific package for your platform in most cases.
+
+The following platform-specific packages are provided at the moment:
+
+| Package | OS | x86 | x64 | ARM |
+| ------- | -- | --- | --- | --- |
+| qbt-win-x86-*version*.zip | [Windows 7 SP1 or later](Setup-Windows.md) | ✓ | ✓ |   |
+| qbt-win-x64-*version*.zip | [Windows 7 SP1 or later](Setup-Windows.md) |   | ✓ |   |
+| qbt-linux-x64-*version*.tar.gz | [Linux](Setup-Linux.md) |    | ✓ |   |
+| qbt-linux-arm-*version*.tar.gz | [Linux](Setup-Linux.md) |    |   | ✓ |
+| qbt-osx-x64-*version*.tar.gz | Mac OS X 10.11 or later |    | ✓ |   |
+
+## Platform-agnostic packages
+Platform-agnostic packages are much more lightweight themselves but required .Net runtime to be installed. These packages can be run on any platform where .Net Core or .Net Framework is available.
+
+| Package | Required Runtime |
+| ------- | ---------------- |
+| qbt-core20-portable-*version*.zip | .Net Core 2.0 or later |
+| qbt-core20-portable-*version*.tar.gz | .Net Core 2.0 or later |
+| qbt-netfx461-*version*.zip | .Net Framework 4.6.1 or later. *Included in Windows 10 v1511 or later, available as a separate download for Windows 7 SP1 or later.* |
+ 
+ > **Note:** Mono runtime is currently not supported, but it may be supported in one of the future versions.
+ 
