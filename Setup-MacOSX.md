@@ -6,4 +6,4 @@ At the moment no PGK or DMG package is provided, so the application must be inst
 # Manual Setup
 *TBD*
 
-*It has not been tested yet, but the manual setup should be the same as for [Linux](Setup-Linux.md).*
+*It has not been tested yet, but the manual setup should be the same as for [Linux](Setup-Linux).*
