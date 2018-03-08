@@ -1,7 +1,7 @@
 # Supported Linux Distributions
 The following linux distributions and their derivatives are supported at moment:
 | Distro | Minimal version |
-| ------ | :-------------: |
+| ------ | ------------- |
 | Ubuntu | 14.04 |
 | Linux Mint | 17 |
 | Debian | 8.7 |
