@@ -22,9 +22,12 @@ Platform-agnostic packages are much more lightweight themselves but required .Ne
 
 | Package | Required Runtime |
 | ------- | ---------------- |
-| qbt-core20-portable-*version*.zip | .Net Core 2.0 or later |
-| qbt-core20-portable-*version*.tar.gz | .Net Core 2.0 or later |
-| qbt-netfx461-*version*.zip | .Net Framework 4.6.1 or later. *Included in Windows 10 v1511 or later, available as a separate download for Windows 7 SP1 or later.* |
- 
- > **Note:** Mono runtime is currently not supported, but it may be supported in one of the future versions.
- 
+| qbt-netcore20-*version*.zip | .Net Core 2.0 or later |
+| qbt-netcore20-*version*.tar.gz | .Net Core 2.0 or later |
+| qbt-netfx46-*version*.zip | **On Windows:** .Net Framework 4.6 or later (*included in Windows 10, available as a separate download for Windows 7 SP1 or later.*) <br/> **On Linux & Mac OS X:** mono 5.4 or later  |
+
+ # Next Topics
+* [Installing qBittorrent CLI on Windows](Setup-Windows)
+* [Installing qBittorrent CLI on Linux](Setup-Linux)
+* [Installing qBittorrent CLI on Mac OS X](Setup-MacOSX)
+* [Installing platform-agnostic packages](Setup-PlatformAgnostic)
