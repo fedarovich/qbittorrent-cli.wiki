@@ -15,7 +15,7 @@ The following platform-specific packages are provided at the moment:
 | qbt-win-x64-*version*.zip | [Windows 7 SP1 or later](Setup-Windows) |   | ✓ |   |
 | qbt-linux-x64-*version*.tar.gz | [Linux](Setup-Linux) |    | ✓ |   |
 | qbt-linux-arm-*version*.tar.gz | [Linux](Setup-Linux) |    |   | ✓ |
-| qbt-osx-x64-*version*.tar.gz | [Mac OS X 10.11 or later](Setup-MacOSX) |    | ✓ |   |
+| qbt-osx-x64-*version*.tar.gz | [Mac OS X 10.12 or later](Setup-MacOSX) |    | ✓ |   |
 
 ## Platform-agnostic packages
 Platform-agnostic packages are much more lightweight themselves but required .Net runtime to be installed. These packages can be run on any platform where .Net Core or .Net Framework is available.

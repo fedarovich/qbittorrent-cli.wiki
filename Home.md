@@ -1,4 +1,4 @@
-qbittorrent CLI is a cross-platform command line interface for remote qBittorrent instances.
+qBittorrent CLI is a cross-platform command line interface for remote qBittorrent instances.
 
 It can be useful for torrent management automation or if you just prefer using command line.
 
