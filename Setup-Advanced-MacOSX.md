@@ -5,7 +5,7 @@ The following macOS versions are supported:
 + 10.12 (Sierra)
 + 10.13 (High Sierra)
 
-> It might be possible to run qBittorrent CLI on earlier Mac OS X versions using **mono** runtime and [platform-agnostics packages](Setup-PlatformAgnostic).
+> It might be possible to run qBittorrent CLI on earlier Mac OS X versions using **mono** runtime and [platform-agnostics packages](Setup-Advanced-PlatformAgnostic).
 
 ## Installing qBittorrent CLI
 1. Download the qBittorrent CLI tar.gz-archive from the [Releases](https://github.com/fedarovich/qbittorrent-cli/releases) page. The archive for macOS has the name `qbt-osx-x64-`*`<version>`*`.tar.gz`.

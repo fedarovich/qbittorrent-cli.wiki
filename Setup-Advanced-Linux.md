@@ -19,7 +19,7 @@ Note that is still quite possible that the application might run on other distro
 
 > Only x64 (aka x86-64, aka AMD64) and ARM platforms are currently supported.
 
-> It might be possible to run qBittorrent CLI on unsupported platforms using **mono** runtime and [platform-agnostics packages](Setup-PlatformAgnostic).
+> It might be possible to run qBittorrent CLI on unsupported platforms using **mono** runtime and [platform-agnostics packages](Setup-Advanced-PlatformAgnostic).
 
 ## Installing prerequisites
 Some packages must be installed before running qBittorrent CLI. Please, see the corresponding chapter for your distribution:

@@ -7,10 +7,10 @@ There are three kinds of packages: **installer packages**, **platform-specific p
 ## Installer packages
 Installer package are the standard installer packages used on the corresponding platforms:
 
-* [MSI](../Basic/Setup-Windows) on Windows
-* [DEB](../Basic/Setup-Linux) on Debian, Ubuntu, Mint and other Debian-based Linux distributions
-* [RPM](../Basic/Setup-Linux) on Fedora, CentOS, openSUSE
-* [PKG](../Basic/Setup-MacOSX) on macOS
+* [MSI](Setup-Windows) on Windows
+* [DEB](Setup-Linux) on Debian, Ubuntu, Mint and other Debian-based Linux distributions
+* [RPM](Setup-Linux) on Fedora, CentOS, openSUSE
+* [PKG](Setup-MacOSX) on macOS
 
 Using installer packages is the **recommended** way to install stable versions of qBittorrent CLI on the supported platforms.
 
@@ -23,11 +23,11 @@ The following platform-specific packages are provided at the moment:
 
 | Package | OS | x86 | x64 | ARM |
 | ------- | -- | --- | --- | --- |
-| qbt-win-x86-*version*.zip | [Windows 7 SP1 or later](Setup-Windows) | ✓ | ✓ |   |
-| qbt-win-x64-*version*.zip | [Windows 7 SP1 or later](Setup-Windows) |   | ✓ |   |
-| qbt-linux-x64-*version*.tar.gz | [Linux](Setup-Linux) |    | ✓ |   |
-| qbt-linux-arm-*version*.tar.gz | [Linux](Setup-Linux) |    |   | ✓ |
-| qbt-osx-x64-*version*.tar.gz | [Mac OS X 10.12 or later](Setup-MacOSX) |    | ✓ |   |
+| qbt-win-x86-*version*.zip | [Windows 7 SP1 or later](Setup-Advanced-Windows) | ✓ | ✓ |   |
+| qbt-win-x64-*version*.zip | [Windows 7 SP1 or later](Setup-Advanced-Windows) |   | ✓ |   |
+| qbt-linux-x64-*version*.tar.gz | [Linux](Setup-Advanced-Linux) |    | ✓ |   |
+| qbt-linux-arm-*version*.tar.gz | [Linux](Setup-Advanced-Linux) |    |   | ✓ |
+| qbt-osx-x64-*version*.tar.gz | [Mac OS X 10.12 or later](Setup-Advanced-MacOSX) |    | ✓ |   |
 
 Platform-specific packages must be manually unpacked and installed. Click the links in the table above to get the detailed installation instructions for the corresponding platform.
 
@@ -42,7 +42,7 @@ Platform-agnostic packages are much more lightweight themselves but required .Ne
 | qbt-netcore20-*version*.tar.gz | .Net Core 2.0 or later |
 | qbt-netfx46-*version*.zip | **On Windows:** .Net Framework 4.6 or later (*included in Windows 10, available as a separate download for Windows 7 SP1 or later.*) <br/> **On Linux & Mac OS X:** [mono 5.4 or later](http://www.mono-project.com)  |
 
-Platform-specific packages must be manually unpacked and installed. Follow the [link](Setup-PlatformAgnostic) to get the detailed installation instructions.
+Platform-specific packages must be manually unpacked and installed. Follow the [link](Setup-Advanced-PlatformAgnostic) to get the detailed installation instructions.
 
 ## Choosing between installer, platform-specific and platform-agnostic packages
 Most users **should use installer packages** to install qBittorrent CLI as they provide easy to use and manage experience for the supported platforms.
@@ -57,8 +57,8 @@ In most cases you should prefer platform-specific packages over platform-agnosti
 You should consider installing **platform-agnostic** packages if your operating system or CPU architecture is not supported by a platform-specific package. For example, you have an x86 version of Ubuntu 12.04. There is no platform-specific package for this platform but you can still download qbt-netfx46-*version*.zip package and run it using [mono](http://www.mono-project.com).
 
 # See Also 
-* [Basic Installation](../Intro)
-* [Installing platform-specific packages on Windows](Setup-Windows)
-* [Installing platform-specific packages on Linux](Setup-Linux)
-* [Installing platform-specific packages on Mac OS X](Setup-MacOSX)
-* [Installing platform-agnostic packages](Setup-PlatformAgnostic)
+* [Basic Installation](Setup-Intro)
+* [Installing platform-specific packages on Windows](Setup-Advanced-Windows)
+* [Installing platform-specific packages on Linux](Setup-Advanced-Linux)
+* [Installing platform-specific packages on Mac OS X](Setup-Advanced-MacOSX)
+* [Installing platform-agnostic packages](Setup-Advanced-PlatformAgnostic)

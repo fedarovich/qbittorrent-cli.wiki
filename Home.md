@@ -2,13 +2,13 @@ qBittorrent CLI is a cross-platform command line interface for remote qBittorren
 
 It can be useful for torrent management automation or if you just prefer using command line.
 
-# Contents
+# Table of Contents
 * [Home](Home)
-* [Setup](Setup/Basic/Intro)
-  * [Windows](Setup/Basic/Setup-Windows)
-  * [Linux](Setup/Basic/Setup-Linux)
-  * [Mac OS X](Setup/Basic/Setup-MacOSX)
-  * [Advanced Setup](Setup/Advanced/Setup-Packages)
+* [Setup](Setup-Intro)
+  * [Windows](Setup-Windows)
+  * [Linux](Setup-Linux)
+  * [Mac OS X](Setup-MacOSX)
+  * [Advanced Setup](Setup-Advanced-Packages)
 * Usage
   * Frequently used commands
   * Settings

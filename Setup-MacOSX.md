@@ -4,7 +4,7 @@ The following macOS versions are supported:
 + 10.12 (Sierra)
 + 10.13 (High Sierra)
 
-> It might be possible to run qBittorrent CLI on earlier Mac OS X versions using **mono** runtime and [platform-agnostics packages](../Advanced/Setup-PlatformAgnostic).
+> It might be possible to run qBittorrent CLI on earlier Mac OS X versions using **mono** runtime and [platform-agnostics packages](Setup-Advanced-PlatformAgnostic).
 
 ## Getting Installation Package
 The installation package is a macOS Installer file with **.pkg** extensions. It is named in the following way:
