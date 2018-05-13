@@ -8,7 +8,7 @@ There are two kinds of platform-agnostic packages: built for .Net Core 2.x runti
 
 On **Windows** platforms it is easier to use the package for **.Net framework 4.6** runtime, as it is preinstalled on Windows 10 and is likely installed on older Windows versions if you have Windows Update enabled. If you don't have it though you can download it from Microsoft website.
 
-On **Linux** and **Mac OS X** platforms it is recommended to use a package for **.Net Core 2.x** runtime as it is considered to be more stable, fast and lightweight. On the other hand, if you have an old or x86 (32-bit) OS, which is not supported by .Net Core 2.x runtime, you can you a package for .Net framework 4.6 and run it using mono 5.4 or later.
+On **Linux** and **Mac OS X** platforms it is recommended to use a package for **.Net Core 2.x** runtime as it is considered to be more stable, fast and lightweight. On the other hand, if you have an old or x86 (32-bit) OS, which is not supported by .Net Core 2.x runtime, you can use a package for .Net framework 4.6 and run it using mono 5.4 or later.
 
 The minimal required OS version is summarized in the following table:
 

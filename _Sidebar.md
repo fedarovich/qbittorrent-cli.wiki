@@ -1,9 +1,10 @@
 # Table of Contents
-* [Setup](Setup-Packages)
-  * [qbittorrent CLI packages](Setup-Packages)
-  * [Windows](Setup-Windows)
-  * [Linux](Setup-Linux)
-  * [Mac OS X](Setup-MacOSX)
+* [Home](Home)
+* [Setup](Setup/Basic/Intro)
+  * [Windows](Setup/Basic/Setup-Windows)
+  * [Linux](Setup/Basic/Setup-Linux)
+  * [Mac OS X](Setup/Basic/Setup-MacOSX)
+  * [Advanced Setup](Setup/Advanced/Setup-Packages)
 * Usage
   * Frequently used commands
   * Settings
