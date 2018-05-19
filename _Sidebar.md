@@ -6,6 +6,6 @@
   * [Mac OS X](Setup-MacOSX)
   * [Advanced Setup](Setup-Advanced-Packages)
 * Usage
-  * Frequently used commands
+  * [Getting Started](Getting-Started)
   * Settings
   * Command reference

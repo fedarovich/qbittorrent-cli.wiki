@@ -10,6 +10,6 @@ It can be useful for torrent management automation or if you just prefer using c
   * [Mac OS X](Setup-MacOSX)
   * [Advanced Setup](Setup-Advanced-Packages)
 * Usage
-  * Frequently used commands
+  * [Getting Started](Getting-Started)
   * Settings
   * Command reference
