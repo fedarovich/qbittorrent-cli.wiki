@@ -30,7 +30,7 @@ In order to that, you will need `qbt torrent list` command.
 It accepts the following parameters:
 * `--username` user name, e.g `--username admin`
 * `--password` user password, e.g. `--password adminadmin`
-* `--url` qBittorent web UI address, e.g. `--url http://localhost:8080`
+* `--url` qBittorrent web UI address, e.g. `--url http://localhost:8080`
 
 So in order to get the list of torrents from the local instance of qBittorrent with the default settings, you may use the following command:
 
@@ -73,3 +73,67 @@ qbt torrent add file some.torrent
 ```
 Of course, you can use an absolute or relative path to the torrent file too.
 
+You can also specify several torrent files at once:
+```
+qbt torrent add file some.torrent other.torrent onemore.torrent
+```
+
+But what if you want to add all torrents in your folder? You can use the globbing feature of your shell to do that.
+
+In **Windows PowerShell** you can do it in the following way:
+```powershell
+qbt torrent add file (ls *.torrent)
+```
+
+In most Linux and macOS shells, like **bash** or **zsh** you can do it even easier:
+```bash
+qbt torrent add file *.torrent
+```
+or you can use the alternative way:
+```bash
+ls *.torrent | xargs qbt torrent add file
+```
+
+You can also add torrents by torrent file URLs
+```
+qbt torrent add url http://releases.ubuntu.com/18.04/ubuntu-18.04-desktop-amd64.iso.torrent
+```
+or magnet links
+```
+qbt torrent add url magnet:?xt=urn:btih:e4be9e4db876e3e3179778b03e906297be5c8dbe&dn=ubuntu-18.04-desktop-amd64.iso&tr=http%3a%2f%2ftorrent.ubuntu.com%3a6969%2fannounce&tr=http%3a%2f%2fipv6.torrent.ubuntu.com%3a6969%2fannounce
+```
+
+Now what if you want to pause, resume or delete your torrent. First of all, you'll need to get the torrent hash. Run `qbt torrent list` command and you'll see the partial torrent hashes in the **Hash** column. You can use these partial hashes to manipulate your torrents. For example, the Hash column for the Ubuntu torrent above contains `e4be9e`. So in order to pause this torrent you can the following command:
+```
+qbt torrent pause e4be9e
+```
+But you can actually pass even shorter string as long as it has no duplicates, e.g.:
+```
+qbt torrent pause e4b
+```
+If there is a duplicate, you'll be asked to select one of the torrents matching this partial hash.
+
+Resuming the torrent is done in the same way:
+```
+qbt torrent resume e4be9e
+```
+
+The deletion command is also similar:
+```
+qbt torrent delete e4be9e
+```
+but it also has an additional option `-f` which you can use to delete both the torrent and the corresponding **downloaded files**:
+```
+qbt torrent delete -f e4be9e
+```
+
+## Getting help
+To get help run the following command:
+```
+qbt --help
+```
+
+You can also get help on subcommand using the same syntax. For example, to get help on `torrent add file` command run the following command:
+```
+qbt torrent add file --help
+```

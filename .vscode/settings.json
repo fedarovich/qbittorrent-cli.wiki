@@ -1,0 +1,15 @@
+{
+    "spellchecker.ignoreWordsList": [
+        "HTTPS",
+        "qBittorrent",
+        "CLI",
+        "macOS",
+        "PowerShell",
+        "Ubuntu",
+        "URLs",
+        "localhost",
+        "admin",
+        "username",
+        "globbing"
+    ]
+}

@@ -94,7 +94,7 @@ sudo apt install qbittorrent-cli
 ```bash
 sudo zypper ar -cf -t YUM -r https://repos.fedarovich.com/opensuse/42/qbittorrent-cli.repo
 ```
-#### Step2. Install qBittorrent CLI
+#### Step 2. Install qBittorrent CLI
 ```bash
 sudo zypper install qbittorrent-cli
 ```

@@ -43,14 +43,14 @@ Alternatively, you can adjust some additional parameters if you click **Advanced
 
 ## Upgrades
 
-In order to upgrade qBittorrent CLI just donwload the MSI package for the new version and install it as usual.
+In order to upgrade qBittorrent CLI just download the MSI package for the new version and install it as usual.
 
 ## Uninstalling
 ### Windows 10
 1. Open **Start Menu**
 2. Press the **Settings** button (it has a picture of gear on it)
 3. In the Settings window press the **Apps** button.
-4. In the **App & features** list find **qBittorrent Command Line Interface** item, click it and press the **Unistall** button
+4. In the **App & features** list find **qBittorrent Command Line Interface** item, click it and press the **Uninstall** button
 
 ## Installing with Chocolatey
 It is also possible to install qBittorrent CLI by using Chocolatey package manager.
