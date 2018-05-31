@@ -41,7 +41,7 @@ sudo mv qbittorrent-cli.asc.gpg /etc/apt/trusted.gpg.d/
 wget -q https://repos.fedarovich.com/debian/stretch/qbittorrent-cli.list
 sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
 ```
-#### Debian 8.*x* (jessie)
+##### Debian 8.*x* (jessie)
 ```bash
 wget -q https://repos.fedarovich.com/debian/jessie/qbittorrent-cli.list
 sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
