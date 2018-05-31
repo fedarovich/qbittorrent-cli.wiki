@@ -18,7 +18,7 @@ The following linux distributions and their derivatives are supported at moment:
 ## Installation
 The installation process is different for the different distributions. Please, find the instructions for your distro below:
 + [Debian](#debian)
-+ [Ubuntu, Mint](#ubuntu--mint)
++ [Ubuntu, Mint](#ubuntu-mint)
 + [openSUSE](#opensuse)
 + [Fedora](#fedora)
 + [CentOS](#centos)
