@@ -8,8 +8,8 @@ The following linux distributions and their derivatives are supported at moment:
 | Linux Mint | 17 |
 | Debian | 8.7 |
 | CentOS | 7 |
-| Fedora | 25 |
-| openSUSE | 42.2 |
+| Fedora | 26 |
+| openSUSE | 42.3 |
 
 > Note that the application might run on other distros. See the [Advanced Setup Guide](Setup-Advanced-PlatformAgnostic) for more details.
 
@@ -17,11 +17,11 @@ The following linux distributions and their derivatives are supported at moment:
 
 ## Installation
 The installation process is different for the different distributions. Please, find the instructions for your distro below:
-+ [Debian](#Debian)
-+ [Ubuntu, Mint](#Ubuntu--Mint)
-+ [openSUSE](#openSUSE)
-+ [Fedora](#Fedora)
-+ [CentOS](#CentOS)
++ [Debian](#debian)
++ [Ubuntu, Mint](#ubuntu--mint)
++ [openSUSE](#opensuse)
++ [Fedora](#fedora)
++ [CentOS](#centos)
 
 ### Debian
 #### Step 1. Install prerequisites.
@@ -90,9 +90,13 @@ sudo apt install qbittorrent-cli
 
 ### openSUSE
 #### Step 1. Add qBittorrent CLI repository.
-##### openSUSU 42.*x*
+##### openSUSE Leap 42.*x*
 ```bash
 sudo zypper ar -cf -t YUM -r https://repos.fedarovich.com/opensuse/42/qbittorrent-cli.repo
+```
+##### openSUSE Leap 15
+```bash
+sudo zypper ar -cf -r https://repos.fedarovich.com/opensuse/15/qbittorrent-cli.repo
 ```
 #### Step 2. Install qBittorrent CLI
 ```bash
@@ -113,10 +117,6 @@ sudo dnf config-manager --add-repo https://repos.fedarovich.com/fedora/27/qbitto
 ##### Fedora 26
 ```bash
 sudo dnf config-manager --add-repo https://repos.fedarovich.com/fedora/26/qbittorrent-cli.repo
-```
-##### Fedora 25
-```bash
-sudo dnf config-manager --add-repo https://repos.fedarovich.com/fedora/25/qbittorrent-cli.repo
 ```
 
 #### Step 2. Install qBittorrent CLI

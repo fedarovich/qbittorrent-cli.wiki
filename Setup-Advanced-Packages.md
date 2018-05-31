@@ -38,8 +38,8 @@ Platform-agnostic packages are much more lightweight themselves but required .Ne
 
 | Package | Required Runtime |
 | ------- | ---------------- |
-| qbt-netcore20-*version*.zip | .Net Core 2.0 or later |
-| qbt-netcore20-*version*.tar.gz | .Net Core 2.0 or later |
+| qbt-netcore21-*version*.zip | .Net Core 2.1 or later |
+| qbt-netcore21-*version*.tar.gz | .Net Core 2.1 or later |
 | qbt-netfx46-*version*.zip | **On Windows:** .Net Framework 4.6 or later (*included in Windows 10, available as a separate download for Windows 7 SP1 or later.*) <br/> **On Linux & Mac OS X:** [mono 5.4 or later](http://www.mono-project.com)  |
 
 Platform-specific packages must be manually unpacked and installed. Follow the [link](Setup-Advanced-PlatformAgnostic) to get the detailed installation instructions.

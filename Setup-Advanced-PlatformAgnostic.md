@@ -3,7 +3,7 @@ There are two kinds of platform-agnostic packages: built for .Net Core 2.x runti
 
 | Package | Required Runtime |
 | ------- | ---------------- |
-| qbt-netcore20-*version*.zip <br/> qbt-netcore20-*version*.tar.gz | [.Net Core 2.0 or later](https://www.microsoft.com/net/download/dotnet-core/runtime-2.0.6) |
+| qbt-netcore21-*version*.zip <br/> qbt-netcore21-*version*.tar.gz | [.Net Core 2.1 or later](https://www.microsoft.com/net/download/dotnet-core/runtime-2.1.0) |
 | qbt-netfx46-*version*.zip <br/> qbt-netfx46-*version*.tar.gz | **On Windows:** .Net Framework 4.6 or later (*included in Windows 10, available as a separate download for Windows Vista SP2 or later.*) <br/> **On Linux & Mac OS X:** [mono 5.4 or later](http://www.mono-project.com/download/stable/#download-lin)  |
 
 On **Windows** platforms it is easier to use the package for **.Net framework 4.6** runtime, as it is preinstalled on Windows 10 and is likely installed on older Windows versions if you have Windows Update enabled. If you don't have it though you can download it from Microsoft website.
@@ -14,7 +14,7 @@ The minimal required OS version is summarized in the following table:
 
 | Runtime | Windows (x86) | Windows (x64) | Linux (x86) <sup>[1](#fn1)</sup> | Linux (x64) <sup>[1](#fn1)</sup> | Linux (ARM) <sup>[1](#fn1)</sup> | Mac OS X |
 | ------- | ------------- | ------------- | ----------- | ----------- | ----------- | -------- |
-| .Net Core 2.x |  7 SP1 | 7 SP1 | *not supported* | Ubuntu 14.04 <br/> Debian 8.7 <br /> CentOS 7  <br/> Fedora 25 <br/> openSUSE 42.2 | Armbian (Ubuntu 16.04) <br/> Armbian (Debian 9) <br /> Raspbian 9 | 10.12 |
+| .Net Core 2.x |  7 SP1 | 7 SP1 | *not supported* | Ubuntu 14.04 <br/> Debian 8.7 <br /> CentOS 7  <br/> Fedora 26 <br/> openSUSE 42.3 | Armbian (Ubuntu 16.04) <br/> Armbian (Debian 9) <br /> Raspbian 9 | 10.12 |
 | .Net Framework 4.6 | Vista SP2 | Vista SP2 | *not supported* | *not supported* | *not supported* | *not supported* | 
 | mono 5.4 | 7 SP1 <sup>[2](#fn2)</sup> | 7 SP1 <sup>[2](#fn2)</sup> | Ubuntu 12.04 <br/> Debian 7 <br/> CentOS 6 | Ubuntu 12.04 <br/> Debian 7 <br/> CentOS 6 <br/> Fedora 27 | Armbian (Debian 8) <br /> Raspbian 8 | 10.7 |
 

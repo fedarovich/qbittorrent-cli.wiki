@@ -10,7 +10,7 @@ The following linux distributions and their derivatives are supported at moment:
 | Debian | 8.7 |
 | RHEL | 7 |
 | CentOS | 7 |
-| Fedora | 25 |
+| Fedora | 26 |
 | Oracle Linux | 7 |
 | openSUSE | 42.2 |
 | SLES | 12 SP 2 |
@@ -34,87 +34,87 @@ Some packages must be installed before running qBittorrent CLI. Please, see the 
   * [Ubuntu 18.04](#ubuntu-1804)
 * Red Hat-based
   * [CentOS 7](#centos-7)
-  * [Fedora 25](#fedora-25)
   * [Fedora 26 or later](#fedora-26-or-later)
 * SuSE-based
-  * [openSUSE 42.3](#opensuse-423)
+  * [openSUSE Leap 42.3](#opensuse-leap-423)
+  * [openSUSE Leap 15](#opensuse-leap-15)
 
 ### Debian 8.x
 Run the following commands:
 ```bash
-su -c 'apt install libunwind8 libcurl3 libssl1.0.0 libicu52'
+su -c 'apt install libssl1.0.0 libicu52'
 ```
 
 ### Debian 9.x
 Run the following commands:
 ```bash
-su -c 'apt install libunwind8 libcurl3 libssl1.0.2 libicu57'
+su -c 'apt install libssl1.0.2 libicu57'
 ```
 
 ### Linux Mint 17
 Run the following commands:
 ```bash
 sudo apt update
-sudo apt install libunwind8 libcurl3 libssl1.0.0 libicu52
+sudo apt install libssl1.0.0 libicu52
 ```
 
 ### Linux Mint 18
 Run the following commands:
 ```bash
 sudo apt update
-sudo apt install libunwind8 libcurl3 libssl1.0.0 libicu55
+sudo apt install libssl1.0.0 libicu55
 ```
 
 ### Ubuntu 14.04
 Run the following commands:
 ```bash
 sudo apt update
-sudo apt install libunwind8 libcurl3 libssl1.0.0 libicu52
+sudo apt install libssl1.0.0 libicu52
 ```
 
 ### Ubuntu 16.04
 Run the following commands:
 ```bash
 sudo apt update
-sudo apt install libunwind8 libcurl3 libssl1.0.0 libicu55
+sudo apt install libssl1.0.0 libicu55
 ```
 
 ### Ubuntu 17.10
 Run the following commands:
 ```bash
 sudo apt update
-sudo apt install libunwind8 libcurl3 libssl1.0.0 libicu57
+sudo apt install libssl1.0.0 libicu57
 ```
 
 ### Ubuntu 18.04
 Run the following commands:
 ```bash
 sudo apt update
-sudo apt install libunwind8 libcurl4 libssl1.0.0 libicu60
+sudo apt install libssl1.0.0 libicu60
 ```
 
 ### CentOS 7
 Run the following commands:
 ```bash
-su -c 'yum install libunwind libcurl openssl-libs libicu'
-```
-
-### Fedora 25
-The required libraries are typically preinstalled, but you should run the following command to ensure they really are:
-```bash
-su -c 'dnf install libunwind libcurl openssl-libs compat-openssl10 libicu'
+su -c 'yum install openssl-libs libicu'
 ```
 
 ### Fedora 26 or later
 The required libraries are typically preinstalled, but you should run the following command to ensure they really are:
 ```bash
-su -c 'dnf install libunwind libcurl openssl-libs libicu'
+su -c 'dnf install openssl-libs compat-openssl10 libicu'
 ```
 
-### openSUSE 42.3
+### openSUSE Leap 42.3
 Run the following commands:
 ```bash
-sudo zypper install libunwind libcurl4 libssl43 libicu
+sudo zypper install libssl43 libicu
+```
+
+### openSUSE Leap 15
+Run the following commands:
+```bash
+sudo zypper install libssl45 libicu
 ```
 
 ## Installing qBittorrent CLI
