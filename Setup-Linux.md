@@ -11,9 +11,9 @@ The following linux distributions and their derivatives are supported at moment:
 | Fedora | 26 |
 | openSUSE Leap | 42.3 |
 
-> Note that the application might run on other distros. See the [Advanced Setup Guide](Setup-Advanced-PlatformAgnostic) for more details.
-
 **Only x64 (aka x86-64, aka AMD64) and ARM platforms are currently supported.**
+
+> Note that the application might run on other distros and platforms (for example, x86). See the [Advanced Setup Guide](Setup-Advanced-PlatformAgnostic) for more details.
 
 ## Installation
 The installation process is different for the different distributions. Please, find the instructions for your distro below:
