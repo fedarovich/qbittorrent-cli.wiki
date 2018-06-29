@@ -3,7 +3,7 @@
 * [Setup](Setup-Intro)
   * [Windows](Setup-Windows)
   * [Linux](Setup-Linux)
-  * [Mac OS X](Setup-MacOSX)
+  * [macOS](Setup-MacOSX)
   * [Advanced Setup](Setup-Advanced-Packages)
 * Usage
   * [Getting Started](Getting-Started)
