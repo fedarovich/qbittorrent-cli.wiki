@@ -9,7 +9,7 @@ The following linux distributions and their derivatives are supported at moment:
 | Debian | 8.7 |
 | CentOS | 7 |
 | Fedora | 26 |
-| openSUSE | 42.3 |
+| openSUSE Leap | 42.3 |
 
 > Note that the application might run on other distros. See the [Advanced Setup Guide](Setup-Advanced-PlatformAgnostic) for more details.
 
