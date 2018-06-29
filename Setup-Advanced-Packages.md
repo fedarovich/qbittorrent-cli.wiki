@@ -60,5 +60,5 @@ You should consider installing **platform-agnostic** packages if your operating 
 * [Basic Installation](Setup-Intro)
 * [Installing platform-specific packages on Windows](Setup-Advanced-Windows)
 * [Installing platform-specific packages on Linux](Setup-Advanced-Linux)
-* [Installing platform-specific packages on Mac OS X](Setup-Advanced-MacOSX)
+* [Installing platform-specific packages on macOS](Setup-Advanced-MacOSX)
 * [Installing platform-agnostic packages](Setup-Advanced-PlatformAgnostic)
