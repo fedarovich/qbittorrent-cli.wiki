@@ -7,6 +7,6 @@ The following platforms are currently supported:
 | -- | --- | --- | --- |
 | [Windows 7 SP1 or later](Setup-Windows) | ✓ | ✓ |   |
 | [Linux](Setup-Linux) *(follow the link to see the supported distros)* |    | ✓ | ✓ |
-| [Mac OS X 10.12 or later](Setup-MacOSX) |    | ✓ |   |
+| [macOS 10.12 or later](Setup-MacOSX) |    | ✓ |   |
 
 Click the corresponding link in the table above to get the instructions how to install qBittorrent CLI on your platform.
