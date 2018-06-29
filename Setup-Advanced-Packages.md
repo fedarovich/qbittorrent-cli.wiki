@@ -27,7 +27,7 @@ The following platform-specific packages are provided at the moment:
 | qbt-win-x64-*version*.zip | [Windows 7 SP1 or later](Setup-Advanced-Windows) |   | ✓ |   |
 | qbt-linux-x64-*version*.tar.gz | [Linux](Setup-Advanced-Linux) |    | ✓ |   |
 | qbt-linux-arm-*version*.tar.gz | [Linux](Setup-Advanced-Linux) |    |   | ✓ |
-| qbt-osx-x64-*version*.tar.gz | [Mac OS X 10.12 or later](Setup-Advanced-MacOSX) |    | ✓ |   |
+| qbt-osx-x64-*version*.tar.gz | [macOS 10.12 or later](Setup-Advanced-MacOSX) |    | ✓ |   |
 
 Platform-specific packages must be manually unpacked and installed. Click the links in the table above to get the detailed installation instructions for the corresponding platform.
 
