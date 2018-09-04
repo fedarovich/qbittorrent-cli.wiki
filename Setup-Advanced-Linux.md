@@ -17,7 +17,7 @@ The following linux distributions and their derivatives are supported at moment:
 
 Note that is still quite possible that the application might run on other distros.
 
-> Only x64 (aka x86-64, aka AMD64) and ARM platforms are currently supported.
+> Only x64 (aka x86-64, aka AMD64), ARM and ARM64 platforms are currently supported.
 
 > It might be possible to run qBittorrent CLI on unsupported platforms using **mono** runtime and [platform-agnostics packages](Setup-Advanced-PlatformAgnostic).
 
