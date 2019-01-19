@@ -12,4 +12,4 @@ It can be useful for torrent management automation or if you just prefer using c
 * Usage
   * [Getting Started](Getting-Started)
   * Settings
-  * Command reference
+  * [Command reference](command-reference)

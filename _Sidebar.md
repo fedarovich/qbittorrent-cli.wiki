@@ -8,4 +8,4 @@
 * Usage
   * [Getting Started](Getting-Started)
   * Settings
-  * Command reference
+  * [Command reference](command-reference)
