@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) move
+## [qbt](qbt) [torrent](qbt-torrent) move
 
 Moves the downloaded files to the other folder.
 

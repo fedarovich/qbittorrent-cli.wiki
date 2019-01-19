@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) [limit](qbt-torrent-limit.md) download
+## [qbt](qbt) [torrent](qbt-torrent) [limit](qbt-torrent-limit) download
 
 Gets or sets torrent download speed limit.
 

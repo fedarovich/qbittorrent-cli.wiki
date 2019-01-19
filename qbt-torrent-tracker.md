@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) tracker
+## [qbt](qbt) [torrent](qbt-torrent) tracker
 
 Gets or adds torrent trackers.
 
@@ -25,8 +25,8 @@ qbt torrent tracker [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [add](qbt-torrent-tracker-add.md) |  | Adds trackers to the torrent. |
-| [list](qbt-torrent-tracker-list.md) |  | Shows the torrent trackers. |
+| [add](qbt-torrent-tracker-add) |  | Adds trackers to the torrent. |
+| [list](qbt-torrent-tracker-list) |  | Shows the torrent trackers. |
 
 
 Run `qbt torrent tracker [command] --help` for more information about a command.

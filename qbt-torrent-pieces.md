@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) pieces
+## [qbt](qbt) [torrent](qbt-torrent) pieces
 
 Shows the torrent pieces' hashes and states.
 

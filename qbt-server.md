@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) server
+## [qbt](qbt) server
 
 Manage qBittorrent server.
 
@@ -25,9 +25,9 @@ qbt server [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [info](qbt-server-info.md) |  | Gets the qBittorrent server info. |
-| [log](qbt-server-log.md) |  | Gets the qBittorrent log. |
-| [settings](qbt-server-settings.md) |  | Manage qBittorrent server settings. |
+| [info](qbt-server-info) |  | Gets the qBittorrent server info. |
+| [log](qbt-server-log) |  | Gets the qBittorrent log. |
+| [settings](qbt-server-settings) |  | Manage qBittorrent server settings. |
 
 
 Run `qbt server [command] --help` for more information about a command.

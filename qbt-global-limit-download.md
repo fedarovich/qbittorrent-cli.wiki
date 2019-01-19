@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [global](qbt-global.md) [limit](qbt-global-limit.md) download
+## [qbt](qbt) [global](qbt-global) [limit](qbt-global-limit) download
 
 Gets or sets global download speed limit.
 

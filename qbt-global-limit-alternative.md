@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [global](qbt-global.md) [limit](qbt-global-limit.md) alternative
+## [qbt](qbt) [global](qbt-global) [limit](qbt-global-limit) alternative
 
 Enables/disables alternative speed mode.
 

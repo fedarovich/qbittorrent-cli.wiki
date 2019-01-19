@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [settings](qbt-settings.md) [reset](qbt-settings-reset.md) password
+## [qbt](qbt) [settings](qbt-settings) [reset](qbt-settings-reset) password
 
 Resets the password
 

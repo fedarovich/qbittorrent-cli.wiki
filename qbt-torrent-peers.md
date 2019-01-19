@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) peers
+## [qbt](qbt) [torrent](qbt-torrent) peers
 
 Show the list of torrent peers.
 

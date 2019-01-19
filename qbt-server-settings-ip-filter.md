@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [server](qbt-server.md) [settings](qbt-server-settings.md) ip-filter
+## [qbt](qbt) [server](qbt-server) [settings](qbt-server-settings) ip-filter
 
 Manages IP filter.
 
@@ -32,10 +32,10 @@ qbt server settings ipfilter [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [add](qbt-server-settings-ip-filter-add.md) |  | Adds IP addresses to the ban-list. |
-| [clear](qbt-server-settings-ip-filter-clear.md) |  | Deletes all IP addresses from the ban-list. |
-| [delete](qbt-server-settings-ip-filter-delete.md) |  | Deletes IP addresses from the ban-list. |
-| [list](qbt-server-settings-ip-filter-list.md) |  | Lists all manually banned IP addresses. |
+| [add](qbt-server-settings-ip-filter-add) |  | Adds IP addresses to the ban-list. |
+| [clear](qbt-server-settings-ip-filter-clear) |  | Deletes all IP addresses from the ban-list. |
+| [delete](qbt-server-settings-ip-filter-delete) |  | Deletes IP addresses from the ban-list. |
+| [list](qbt-server-settings-ip-filter-list) |  | Lists all manually banned IP addresses. |
 
 
 Run `qbt server settings ip-filter [command] --help` for more information about a command.

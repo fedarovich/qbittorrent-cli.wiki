@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [network](qbt-network.md) [credentials](qbt-network-credentials.md) add
+## [qbt](qbt) [network](qbt-network) [credentials](qbt-network-credentials) add
 
 Adds a credential.
 

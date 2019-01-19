@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [server](qbt-server.md) [settings](qbt-server-settings.md) [authentication](qbt-server-settings-authentication.md) whitelist
+## [qbt](qbt) [server](qbt-server) [settings](qbt-server-settings) [authentication](qbt-server-settings-authentication) whitelist
 
 Manages authentication bypass whitelist.
 
@@ -25,10 +25,10 @@ qbt server settings authentication whitelist [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [clear](qbt-server-settings-authentication-whitelist-clear.md) |  | Deletes all IP subnets from authentication bypass whitelist. |
-| [delete](qbt-server-settings-authentication-whitelist-delete.md) |  | Deletes IP subnets from authentication bypass whitelist. |
-| [list](qbt-server-settings-authentication-whitelist-list.md) |  | Shows authentication bypass whitelist. |
-| [whitelist](qbt-server-settings-authentication-whitelist-whitelist.md) | white-list<br/>wl | Adds IP subnets to authentication bypass whitelist. |
+| [clear](qbt-server-settings-authentication-whitelist-clear) |  | Deletes all IP subnets from authentication bypass whitelist. |
+| [delete](qbt-server-settings-authentication-whitelist-delete) |  | Deletes IP subnets from authentication bypass whitelist. |
+| [list](qbt-server-settings-authentication-whitelist-list) |  | Shows authentication bypass whitelist. |
+| [whitelist](qbt-server-settings-authentication-whitelist-whitelist) | white-list<br/>wl | Adds IP subnets to authentication bypass whitelist. |
 
 
 Run `qbt server settings authentication whitelist [command] --help` for more information about a command.

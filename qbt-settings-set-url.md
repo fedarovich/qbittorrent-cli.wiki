@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [settings](qbt-settings.md) [set](qbt-settings-set.md) url
+## [qbt](qbt) [settings](qbt-settings) [set](qbt-settings-set) url
 
 Sets the default server URL.
 

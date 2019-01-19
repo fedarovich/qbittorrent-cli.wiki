@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [network](qbt-network.md) [proxy](qbt-network-proxy.md) reset
+## [qbt](qbt) [network](qbt-network) [proxy](qbt-network-proxy) reset
 
 Resets proxy settings.
 

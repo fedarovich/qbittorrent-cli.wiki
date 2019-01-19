@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) settings
+## [qbt](qbt) settings
 
 Gets or sets this application's settings.
 
@@ -21,8 +21,8 @@ qbt settings [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [reset](qbt-settings-reset.md) |  | Resets the specified settings to their default values. |
-| [set](qbt-settings-set.md) |  | Sets the new value for the specified setting. |
+| [reset](qbt-settings-reset) |  | Resets the specified settings to their default values. |
+| [set](qbt-settings-set) |  | Sets the new value for the specified setting. |
 
 
 Run `qbt settings [command] --help` for more information about a command.

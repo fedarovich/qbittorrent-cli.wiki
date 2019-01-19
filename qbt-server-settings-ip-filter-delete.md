@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [server](qbt-server.md) [settings](qbt-server-settings.md) [ip-filter](qbt-server-settings-ip-filter.md) delete
+## [qbt](qbt) [server](qbt-server) [settings](qbt-server-settings) [ip-filter](qbt-server-settings-ip-filter) delete
 
 Deletes IP addresses from the ban-list.
 

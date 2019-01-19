@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) resume
+## [qbt](qbt) [torrent](qbt-torrent) resume
 
 Resumes the specified torrent or all torrents.
 

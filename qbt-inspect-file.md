@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [inspect](qbt-inspect.md) file
+## [qbt](qbt) [inspect](qbt-inspect) file
 
 Inspects the torrent file.
 

@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [category](qbt-category.md) add
+## [qbt](qbt) [category](qbt-category) add
 
 Adds a new category.
 

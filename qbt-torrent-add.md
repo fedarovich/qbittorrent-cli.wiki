@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) add
+## [qbt](qbt) [torrent](qbt-torrent) add
 
 Adds new torrents.
 
@@ -25,8 +25,8 @@ qbt torrent add [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [file](qbt-torrent-add-file.md) |  | Adds new torrents from torrent files. |
-| [url](qbt-torrent-add-url.md) |  | Adds new torrents by URLS. |
+| [file](qbt-torrent-add-file) |  | Adds new torrents from torrent files. |
+| [url](qbt-torrent-add-url) |  | Adds new torrents by URLS. |
 
 
 Run `qbt torrent add [command] --help` for more information about a command.

@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) properties
+## [qbt](qbt) [torrent](qbt-torrent) properties
 
 Shows the torrent properties.
 

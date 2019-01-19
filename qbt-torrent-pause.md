@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) pause
+## [qbt](qbt) [torrent](qbt-torrent) pause
 
 Pauses the specified torrent or all torrents.
 

@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) rename
+## [qbt](qbt) [torrent](qbt-torrent) rename
 
 Renames the torrent.
 

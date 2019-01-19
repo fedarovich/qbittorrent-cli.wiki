@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [network](qbt-network.md) credentials
+## [qbt](qbt) [network](qbt-network) credentials
 
 Change network credentials.
 
@@ -21,9 +21,9 @@ qbt network credentials [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [add](qbt-network-credentials-add.md) |  | Adds a credential. |
-| [clear](qbt-network-credentials-clear.md) |  | Deletes all credentials. |
-| [delete](qbt-network-credentials-delete.md) |  | Deletes the credential. |
+| [add](qbt-network-credentials-add) |  | Adds a credential. |
+| [clear](qbt-network-credentials-clear) |  | Deletes all credentials. |
+| [delete](qbt-network-credentials-delete) |  | Deletes the credential. |
 
 
 Run `qbt network credentials [command] --help` for more information about a command.

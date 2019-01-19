@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [network](qbt-network.md) [proxy](qbt-network-proxy.md) set
+## [qbt](qbt) [network](qbt-network) [proxy](qbt-network-proxy) set
 
 Configures proxy to use.
 

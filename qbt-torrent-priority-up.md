@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) [priority](qbt-torrent-priority.md) up
+## [qbt](qbt) [torrent](qbt-torrent) [priority](qbt-torrent-priority) up
 
 Increases torrent priority.
 

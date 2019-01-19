@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [server](qbt-server.md) [settings](qbt-server-settings.md) [tracker](qbt-server-settings-tracker.md) list
+## [qbt](qbt) [server](qbt-server) [settings](qbt-server-settings) [tracker](qbt-server-settings-tracker) list
 
 Shows the list of additional trackers.
 

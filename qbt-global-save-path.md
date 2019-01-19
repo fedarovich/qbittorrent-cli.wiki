@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [global](qbt-global.md) save-path
+## [qbt](qbt) [global](qbt-global) save-path
 
 Gets the default folder for downloaded torrents.
 

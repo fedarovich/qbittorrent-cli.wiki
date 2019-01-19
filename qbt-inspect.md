@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) inspect
+## [qbt](qbt) inspect
 
 Inspects the torrent.
 
@@ -21,7 +21,7 @@ qbt inspect [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [file](qbt-inspect-file.md) |  | Inspects the torrent file. |
+| [file](qbt-inspect-file) |  | Inspects the torrent file. |
 
 
 Run `qbt inspect [command] --help` for more information about a command.

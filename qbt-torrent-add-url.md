@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) [add](qbt-torrent-add.md) url
+## [qbt](qbt) [torrent](qbt-torrent) [add](qbt-torrent-add) url
 
 Adds new torrents by URLS.
 

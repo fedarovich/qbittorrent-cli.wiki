@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [server](qbt-server.md) [settings](qbt-server-settings.md) web
+## [qbt](qbt) [server](qbt-server) [settings](qbt-server-settings) web
 
 Manages web UI and API settings.
 

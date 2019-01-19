@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [global](qbt-global.md) limit
+## [qbt](qbt) [global](qbt-global) limit
 
 Gets or sets global download and upload speed limits.
 
@@ -25,9 +25,9 @@ qbt global limit [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [alternative](qbt-global-limit-alternative.md) |  | Enables/disables alternative speed mode. |
-| [download](qbt-global-limit-download.md) |  | Gets or sets global download speed limit. |
-| [upload](qbt-global-limit-upload.md) |  | Gets or sets global upload speed limit. |
+| [alternative](qbt-global-limit-alternative) |  | Enables/disables alternative speed mode. |
+| [download](qbt-global-limit-download) |  | Gets or sets global download speed limit. |
+| [upload](qbt-global-limit-upload) |  | Gets or sets global upload speed limit. |
 
 
 Run `qbt global limit [command] --help` for more information about a command.

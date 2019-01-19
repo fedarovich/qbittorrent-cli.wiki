@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [server](qbt-server.md) [settings](qbt-server-settings.md) [tracker](qbt-server-settings-tracker.md) delete
+## [qbt](qbt) [server](qbt-server) [settings](qbt-server-settings) [tracker](qbt-server-settings-tracker) delete
 
 Deletes additional trackers.
 

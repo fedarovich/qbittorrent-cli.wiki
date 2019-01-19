@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [server](qbt-server.md) [settings](qbt-server-settings.md) email
+## [qbt](qbt) [server](qbt-server) [settings](qbt-server-settings) email
 
 Manages e-mail notifications.
 

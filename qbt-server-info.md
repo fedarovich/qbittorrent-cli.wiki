@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [server](qbt-server.md) info
+## [qbt](qbt) [server](qbt-server) info
 
 Gets the qBittorrent server info.
 

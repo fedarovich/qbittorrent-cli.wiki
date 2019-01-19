@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [category](qbt-category.md) delete
+## [qbt](qbt) [category](qbt-category) delete
 
 Deletes one or several categories.
 

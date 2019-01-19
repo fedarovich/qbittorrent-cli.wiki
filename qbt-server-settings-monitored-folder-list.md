@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [server](qbt-server.md) [settings](qbt-server-settings.md) [monitored-folder](qbt-server-settings-monitored-folder.md) list
+## [qbt](qbt) [server](qbt-server) [settings](qbt-server-settings) [monitored-folder](qbt-server-settings-monitored-folder) list
 
 Shows the monitored folder list.
 

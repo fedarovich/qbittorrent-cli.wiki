@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [global](qbt-global.md) [limit](qbt-global-limit.md) upload
+## [qbt](qbt) [global](qbt-global) [limit](qbt-global-limit) upload
 
 Gets or sets global upload speed limit.
 

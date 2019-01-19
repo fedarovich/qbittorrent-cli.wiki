@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) [limit](qbt-torrent-limit.md) upload
+## [qbt](qbt) [torrent](qbt-torrent) [limit](qbt-torrent-limit) upload
 
 Gets or sets torrent upload speed limit.
 

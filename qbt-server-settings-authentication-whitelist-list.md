@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [server](qbt-server.md) [settings](qbt-server-settings.md) [authentication](qbt-server-settings-authentication.md) [whitelist](qbt-server-settings-authentication-whitelist.md) list
+## [qbt](qbt) [server](qbt-server) [settings](qbt-server-settings) [authentication](qbt-server-settings-authentication) [whitelist](qbt-server-settings-authentication-whitelist) list
 
 Shows authentication bypass whitelist.
 

@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) limit
+## [qbt](qbt) [torrent](qbt-torrent) limit
 
 Gets or sets download and upload speed limits.
 
@@ -25,8 +25,8 @@ qbt torrent limit [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [download](qbt-torrent-limit-download.md) |  | Gets or sets torrent download speed limit. |
-| [upload](qbt-torrent-limit-upload.md) |  | Gets or sets torrent upload speed limit. |
+| [download](qbt-torrent-limit-download) |  | Gets or sets torrent download speed limit. |
+| [upload](qbt-torrent-limit-upload) |  | Gets or sets torrent upload speed limit. |
 
 
 Run `qbt torrent limit [command] --help` for more information about a command.

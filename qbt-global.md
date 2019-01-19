@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) global
+## [qbt](qbt) global
 
 Gets or sets global qBittorrent settings.
 
@@ -25,9 +25,9 @@ qbt global [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [info](qbt-global-info.md) |  | Gets the global transfer info. |
-| [limit](qbt-global-limit.md) |  | Gets or sets global download and upload speed limits. |
-| [save-path](qbt-global-save-path.md) |  | Gets the default folder for downloaded torrents. |
+| [info](qbt-global-info) |  | Gets the global transfer info. |
+| [limit](qbt-global-limit) |  | Gets or sets global download and upload speed limits. |
+| [save-path](qbt-global-save-path) |  | Gets the default folder for downloaded torrents. |
 
 
 Run `qbt global [command] --help` for more information about a command.

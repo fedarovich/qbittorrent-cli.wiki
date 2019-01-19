@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [global](qbt-global.md) info
+## [qbt](qbt) [global](qbt-global) info
 
 Gets the global transfer info.
 

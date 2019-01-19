@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) category
+## [qbt](qbt) [torrent](qbt-torrent) category
 
 Sets the torrent category.
 

@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [server](qbt-server.md) [settings](qbt-server-settings.md) monitored-folder
+## [qbt](qbt) [server](qbt-server) [settings](qbt-server-settings) monitored-folder
 
 Manages monitored folders.
 
@@ -33,10 +33,10 @@ qbt server settings mf [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [add](qbt-server-settings-monitored-folder-add.md) |  | Adds or updates a monitored folder. |
-| [clear](qbt-server-settings-monitored-folder-clear.md) |  | Deletes all monitored folders. |
-| [delete](qbt-server-settings-monitored-folder-delete.md) |  | Deletes a monitored folder. |
-| [list](qbt-server-settings-monitored-folder-list.md) |  | Shows the monitored folder list. |
+| [add](qbt-server-settings-monitored-folder-add) |  | Adds or updates a monitored folder. |
+| [clear](qbt-server-settings-monitored-folder-clear) |  | Deletes all monitored folders. |
+| [delete](qbt-server-settings-monitored-folder-delete) |  | Deletes a monitored folder. |
+| [list](qbt-server-settings-monitored-folder-list) |  | Shows the monitored folder list. |
 
 
 Run `qbt server settings monitored-folder [command] --help` for more information about a command.

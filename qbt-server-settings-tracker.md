@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [server](qbt-server.md) [settings](qbt-server-settings.md) tracker
+## [qbt](qbt) [server](qbt-server) [settings](qbt-server-settings) tracker
 
 Manages additional trackers.
 
@@ -25,10 +25,10 @@ qbt server settings tracker [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [add](qbt-server-settings-tracker-add.md) |  | Adds additional trackers. |
-| [clear](qbt-server-settings-tracker-clear.md) |  | Deletes all additional trackers. |
-| [delete](qbt-server-settings-tracker-delete.md) |  | Deletes additional trackers. |
-| [list](qbt-server-settings-tracker-list.md) |  | Shows the list of additional trackers. |
+| [add](qbt-server-settings-tracker-add) |  | Adds additional trackers. |
+| [clear](qbt-server-settings-tracker-clear) |  | Deletes all additional trackers. |
+| [delete](qbt-server-settings-tracker-delete) |  | Deletes additional trackers. |
+| [list](qbt-server-settings-tracker-list) |  | Shows the list of additional trackers. |
 
 
 Run `qbt server settings tracker [command] --help` for more information about a command.

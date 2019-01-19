@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) [priority](qbt-torrent-priority.md) min
+## [qbt](qbt) [torrent](qbt-torrent) [priority](qbt-torrent-priority) min
 
 Sets minimal torrent priority.
 

@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [network](qbt-network.md) settings
+## [qbt](qbt) [network](qbt-network) settings
 
 Configure network settings.
 

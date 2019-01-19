@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [server](qbt-server.md) log
+## [qbt](qbt) [server](qbt-server) log
 
 Gets the qBittorrent log.
 

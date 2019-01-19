@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) delete
+## [qbt](qbt) [torrent](qbt-torrent) delete
 
 Deletes the torrent.
 

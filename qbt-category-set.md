@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [category](qbt-category.md) set
+## [qbt](qbt) [category](qbt-category) set
 
 Changes category properties. Requires qBittorrent 4.1.3 or later.
 

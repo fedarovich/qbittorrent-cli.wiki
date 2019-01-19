@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) [file](qbt-torrent-file.md) priority
+## [qbt](qbt) [torrent](qbt-torrent) [file](qbt-torrent-file) priority
 
 Gets or sets file priority.
 

@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [settings](qbt-settings.md) [set](qbt-settings-set.md) password
+## [qbt](qbt) [settings](qbt-settings) [set](qbt-settings-set) password
 
 Sets the default password.
 

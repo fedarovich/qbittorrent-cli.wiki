@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) [priority](qbt-torrent-priority.md) max
+## [qbt](qbt) [torrent](qbt-torrent) [priority](qbt-torrent-priority) max
 
 Sets maximal torrent priority.
 

@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [settings](qbt-settings.md) [reset](qbt-settings-reset.md) all
+## [qbt](qbt) [settings](qbt-settings) [reset](qbt-settings-reset) all
 
 Resets all settings to their defaults.
 

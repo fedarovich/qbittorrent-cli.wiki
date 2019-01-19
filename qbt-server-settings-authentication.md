@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [server](qbt-server.md) [settings](qbt-server-settings.md) authentication
+## [qbt](qbt) [server](qbt-server) [settings](qbt-server-settings) authentication
 
 Manages authentication settings.
 
@@ -34,7 +34,7 @@ qbt server settings auth [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [whitelist](qbt-server-settings-authentication-whitelist.md) |  | Manages authentication bypass whitelist. |
+| [whitelist](qbt-server-settings-authentication-whitelist) |  | Manages authentication bypass whitelist. |
 
 
 Run `qbt server settings authentication [command] --help` for more information about a command.

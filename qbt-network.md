@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) network
+## [qbt](qbt) network
 
 Configure network settings, credentials, etc.
 
@@ -21,9 +21,9 @@ qbt network [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [credentials](qbt-network-credentials.md) |  | Change network credentials. |
-| [proxy](qbt-network-proxy.md) |  | Manages proxy connection. |
-| [settings](qbt-network-settings.md) |  | Configure network settings. |
+| [credentials](qbt-network-credentials) |  | Change network credentials. |
+| [proxy](qbt-network-proxy) |  | Manages proxy connection. |
+| [settings](qbt-network-settings) |  | Configure network settings. |
 
 
 Run `qbt network [command] --help` for more information about a command.

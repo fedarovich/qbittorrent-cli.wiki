@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [network](qbt-network.md) proxy
+## [qbt](qbt) [network](qbt-network) proxy
 
 Manages proxy connection.
 
@@ -21,8 +21,8 @@ qbt network proxy [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [reset](qbt-network-proxy-reset.md) |  | Resets proxy settings. |
-| [set](qbt-network-proxy-set.md) |  | Configures proxy to use. |
+| [reset](qbt-network-proxy-reset) |  | Resets proxy settings. |
+| [set](qbt-network-proxy-set) |  | Configures proxy to use. |
 
 
 Run `qbt network proxy [command] --help` for more information about a command.

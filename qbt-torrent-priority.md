@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) priority
+## [qbt](qbt) [torrent](qbt-torrent) priority
 
 Changes torrent priority.
 
@@ -25,10 +25,10 @@ qbt torrent priority [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [down](qbt-torrent-priority-down.md) |  | Decreases torrent priority. |
-| [max](qbt-torrent-priority-max.md) |  | Sets maximal torrent priority. |
-| [min](qbt-torrent-priority-min.md) |  | Sets minimal torrent priority. |
-| [up](qbt-torrent-priority-up.md) |  | Increases torrent priority. |
+| [down](qbt-torrent-priority-down) |  | Decreases torrent priority. |
+| [max](qbt-torrent-priority-max) |  | Sets maximal torrent priority. |
+| [min](qbt-torrent-priority-min) |  | Sets minimal torrent priority. |
+| [up](qbt-torrent-priority-up) |  | Increases torrent priority. |
 
 
 Run `qbt torrent priority [command] --help` for more information about a command.

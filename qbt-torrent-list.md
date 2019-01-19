@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) list
+## [qbt](qbt) [torrent](qbt-torrent) list
 
 Shows the torrent list.
 

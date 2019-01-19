@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [category](qbt-category.md) list
+## [qbt](qbt) [category](qbt-category) list
 
 Shows the category list.
 

@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [server](qbt-server.md) [settings](qbt-server-settings.md) connection
+## [qbt](qbt) [server](qbt-server) [settings](qbt-server-settings) connection
 
 Manages connection settings.
 

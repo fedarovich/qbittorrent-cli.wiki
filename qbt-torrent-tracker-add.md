@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) [tracker](qbt-torrent-tracker.md) add
+## [qbt](qbt) [torrent](qbt-torrent) [tracker](qbt-torrent-tracker) add
 
 Adds trackers to the torrent.
 

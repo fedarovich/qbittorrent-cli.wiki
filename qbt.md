@@ -20,13 +20,13 @@ qbt [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [category](qbt-category.md) |  | Manage categories. |
-| [global](qbt-global.md) |  | Gets or sets global qBittorrent settings. |
-| [inspect](qbt-inspect.md) |  | Inspects the torrent. |
-| [network](qbt-network.md) |  | Configure network settings, credentials, etc. |
-| [server](qbt-server.md) |  | Manage qBittorrent server. |
-| [settings](qbt-settings.md) |  | Gets or sets this application's settings. |
-| [torrent](qbt-torrent.md) |  | Manage torrents. |
+| [category](qbt-category) |  | Manage categories. |
+| [global](qbt-global) |  | Gets or sets global qBittorrent settings. |
+| [inspect](qbt-inspect) |  | Inspects the torrent. |
+| [network](qbt-network) |  | Configure network settings, credentials, etc. |
+| [server](qbt-server) |  | Manage qBittorrent server. |
+| [settings](qbt-settings) |  | Gets or sets this application's settings. |
+| [torrent](qbt-torrent) |  | Manage torrents. |
 
 
 Run `qbt [command] --help` for more information about a command.

@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) options
+## [qbt](qbt) [torrent](qbt-torrent) options
 
 Sets torrent options.
 

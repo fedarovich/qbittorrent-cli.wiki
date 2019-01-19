@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [server](qbt-server.md) [settings](qbt-server-settings.md) [monitored-folder](qbt-server-settings-monitored-folder.md) delete
+## [qbt](qbt) [server](qbt-server) [settings](qbt-server-settings) [monitored-folder](qbt-server-settings-monitored-folder) delete
 
 Deletes a monitored folder.
 

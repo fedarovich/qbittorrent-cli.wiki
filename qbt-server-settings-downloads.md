@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [server](qbt-server.md) [settings](qbt-server-settings.md) downloads
+## [qbt](qbt) [server](qbt-server) [settings](qbt-server-settings) downloads
 
 Manages folders and options for downloads.
 

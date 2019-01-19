@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) check
+## [qbt](qbt) [torrent](qbt-torrent) check
 
 Rechecks the torrent.
 

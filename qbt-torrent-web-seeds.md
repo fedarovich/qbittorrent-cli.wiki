@@ -1,5 +1,5 @@
 # Command Reference
-## [qbt](qbt.md) [torrent](qbt-torrent.md) web-seeds
+## [qbt](qbt) [torrent](qbt-torrent) web-seeds
 
 Shows the torrent web seeds.
 
