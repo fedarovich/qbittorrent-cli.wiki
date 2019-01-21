@@ -12,7 +12,7 @@ qbt settings reset url [options]
 
 ### Options
 
-| Long form | Short form | Symbol form | Description |
-| --------- | ---------- | ----------- | ----------- |
-| `--help` | `-h` | `-?` | Show help information |
+| Option | Description |
+| ------ | ----------- |
+| `--help`<br/>`-h`<br/>`-?` | Show help information |
 

@@ -12,9 +12,9 @@ qbt network credentials delete [options]
 
 ### Options
 
-| Long form | Short form | Symbol form | Description |
-| --------- | ---------- | ----------- | ----------- |
-| `--url <`*`URL`*`>` |  |  | URL |
-| `--auth-type <`*`AUTH_TYPE`*`>` | `-a <`*`AUTH_TYPE`*`>` |  | Authentication type |
-| `--help` | `-h` | `-?` | Show help information |
+| Option | Description |
+| ------ | ----------- |
+| `--url <`*`URL`*`>`<br/><br/> | URL |
+| `--auth-type <`*`AUTH_TYPE`*`>`<br/>`-a <`*`AUTH_TYPE`*`>`<br/> | Authentication type |
+| `--help`<br/>`-h`<br/>`-?` | Show help information |
 

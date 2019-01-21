@@ -12,19 +12,19 @@ qbt torrent category [arguments] [options]
 
 ### Arguments
 
-| Option | Description |
-| ------ | ----------- |
+| Argument | Description |
+| -------- | ----------- |
 | `<HASH>` | Full or partial torrent hash |
 
 
 ### Options
 
-| Long form | Short form | Symbol form | Description |
-| --------- | ---------- | ----------- | ----------- |
-| `--set <`*`CATEGORY`*`>` |  |  | The category name to set. |
-| `--url <`*`SERVER_URL`*`>` |  |  | QBittorrent Server URL |
-| `--username <`*`USERNAME`*`>` |  |  | User name |
-| `--password <`*`PASSWORD`*`>` |  |  | User password |
-| `--ask-for-password` |  |  | Ask the user to enter a password in a secure way. |
-| `--help` | `-h` | `-?` | Show help information |
+| Option | Description |
+| ------ | ----------- |
+| `--set <`*`CATEGORY`*`>`<br/><br/> | The category name to set. |
+| `--url <`*`SERVER_URL`*`>`<br/><br/> | QBittorrent Server URL |
+| `--username <`*`USERNAME`*`>`<br/><br/> | User name |
+| `--password <`*`PASSWORD`*`>`<br/><br/> | User password |
+| `--ask-for-password`<br/><br/> | Ask the user to enter a password in a secure way. |
+| `--help`<br/>`-h`<br/>`-?` | Show help information |
 

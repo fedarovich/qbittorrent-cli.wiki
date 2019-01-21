@@ -12,10 +12,10 @@ qbt settings set password [options]
 
 ### Options
 
-| Long form | Short form | Symbol form | Description |
-| --------- | ---------- | ----------- | ----------- |
-| `--no-warn` | `-y` |  | Do not warn about storing password may be unsecure. |
-| `--help` | `-h` | `-?` | Show help information |
+| Option | Description |
+| ------ | ----------- |
+| `--no-warn`<br/>`-y`<br/> | Do not warn about storing password may be unsecure. |
+| `--help`<br/>`-h`<br/>`-?` | Show help information |
 
 ### Details
 

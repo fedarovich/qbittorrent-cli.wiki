@@ -12,14 +12,14 @@ qbt settings set url [arguments] [options]
 
 ### Arguments
 
-| Option | Description |
-| ------ | ----------- |
+| Argument | Description |
+| -------- | ----------- |
 | `URL` | The default server URL. |
 
 
 ### Options
 
-| Long form | Short form | Symbol form | Description |
-| --------- | ---------- | ----------- | ----------- |
-| `--help` | `-h` | `-?` | Show help information |
+| Option | Description |
+| ------ | ----------- |
+| `--help`<br/>`-h`<br/>`-?` | Show help information |
 

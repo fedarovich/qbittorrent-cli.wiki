@@ -12,9 +12,9 @@ qbt network credentials [options] [command]
 
 ### Options
 
-| Long form | Short form | Symbol form | Description |
-| --------- | ---------- | ----------- | ----------- |
-| `--help` | `-h` | `-?` | Show help information |
+| Option | Description |
+| ------ | ----------- |
+| `--help`<br/>`-h`<br/>`-?` | Show help information |
 
 
 ### Commands

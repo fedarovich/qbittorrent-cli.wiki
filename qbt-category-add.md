@@ -12,19 +12,19 @@ qbt category add [arguments] [options]
 
 ### Arguments
 
-| Option | Description |
-| ------ | ----------- |
+| Argument | Description |
+| -------- | ----------- |
 | `<NAME>` | Category name. |
 
 
 ### Options
 
-| Long form | Short form | Symbol form | Description |
-| --------- | ---------- | ----------- | ----------- |
-| `--save-path <`*`PATH`*`>` | `-s <`*`PATH`*`>` |  | The save path for the category. Requires qBittorrent 4.1.3 or later. |
-| `--url <`*`SERVER_URL`*`>` |  |  | QBittorrent Server URL |
-| `--username <`*`USERNAME`*`>` |  |  | User name |
-| `--password <`*`PASSWORD`*`>` |  |  | User password |
-| `--ask-for-password` |  |  | Ask the user to enter a password in a secure way. |
-| `--help` | `-h` | `-?` | Show help information |
+| Option | Description |
+| ------ | ----------- |
+| `--save-path <`*`PATH`*`>`<br/>`-s <`*`PATH`*`>`<br/> | The save path for the category. Requires qBittorrent 4.1.3 or later. |
+| `--url <`*`SERVER_URL`*`>`<br/><br/> | QBittorrent Server URL |
+| `--username <`*`USERNAME`*`>`<br/><br/> | User name |
+| `--password <`*`PASSWORD`*`>`<br/><br/> | User password |
+| `--ask-for-password`<br/><br/> | Ask the user to enter a password in a secure way. |
+| `--help`<br/>`-h`<br/>`-?` | Show help information |
 

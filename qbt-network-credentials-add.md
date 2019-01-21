@@ -12,12 +12,12 @@ qbt network credentials add [options]
 
 ### Options
 
-| Long form | Short form | Symbol form | Description |
-| --------- | ---------- | ----------- | ----------- |
-| `--url <`*`URL`*`>` |  |  | URL |
-| `--auth-type <`*`AUTH_TYPE`*`>` | `-a <`*`AUTH_TYPE`*`>` |  | Authentication type |
-| `--username <`*`USERNAME`*`>` | `-u <`*`USERNAME`*`>` |  | Username |
-| `--password <`*`PASSWORD`*`>` | `-p <`*`PASSWORD`*`>` |  | Password |
-| `--domain <`*`DOMAIN`*`>` | `-d <`*`DOMAIN`*`>` |  | Domain |
-| `--help` | `-h` | `-?` | Show help information |
+| Option | Description |
+| ------ | ----------- |
+| `--url <`*`URL`*`>`<br/><br/> | URL |
+| `--auth-type <`*`AUTH_TYPE`*`>`<br/>`-a <`*`AUTH_TYPE`*`>`<br/> | Authentication type |
+| `--username <`*`USERNAME`*`>`<br/>`-u <`*`USERNAME`*`>`<br/> | Username |
+| `--password <`*`PASSWORD`*`>`<br/>`-p <`*`PASSWORD`*`>`<br/> | Password |
+| `--domain <`*`DOMAIN`*`>`<br/>`-d <`*`DOMAIN`*`>`<br/> | Domain |
+| `--help`<br/>`-h`<br/>`-?` | Show help information |
 

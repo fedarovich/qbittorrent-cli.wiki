@@ -12,9 +12,9 @@ qbt network settings [options]
 
 ### Options
 
-| Long form | Short form | Symbol form | Description |
-| --------- | ---------- | ----------- | ----------- |
-| `--use-default-credentials <`*`BOOL`*`>` | `-d <`*`BOOL`*`>` |  | Use your current domain credentials to authenticate. |
-| `--ignore-certificate-errors <`*`BOOL`*`>` | `-i <`*`BOOL`*`>` |  | Ignore certificate validation errors. WARNING: Settings this property to TRUE can be dangerous! |
-| `--help` | `-h` | `-?` | Show help information |
+| Option | Description |
+| ------ | ----------- |
+| `--use-default-credentials <`*`BOOL`*`>`<br/>`-d <`*`BOOL`*`>`<br/> | Use your current domain credentials to authenticate. |
+| `--ignore-certificate-errors <`*`BOOL`*`>`<br/>`-i <`*`BOOL`*`>`<br/> | Ignore certificate validation errors. WARNING: Settings this property to TRUE can be dangerous! |
+| `--help`<br/>`-h`<br/>`-?` | Show help information |
 

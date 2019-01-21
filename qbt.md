@@ -10,10 +10,10 @@ qbt [options] [command]
 
 ### Options
 
-| Long form | Short form | Symbol form | Description |
-| --------- | ---------- | ----------- | ----------- |
-| `--version` |  |  | Show version information |
-| `--help` | `-h` | `-?` | Show help information |
+| Option | Description |
+| ------ | ----------- |
+| `--version`<br/><br/> | Show version information |
+| `--help`<br/>`-h`<br/>`-?` | Show help information |
 
 
 ### Commands

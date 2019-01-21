@@ -12,14 +12,14 @@ qbt settings set username [arguments] [options]
 
 ### Arguments
 
-| Option | Description |
-| ------ | ----------- |
+| Argument | Description |
+| -------- | ----------- |
 | `username` | The default user name. |
 
 
 ### Options
 
-| Long form | Short form | Symbol form | Description |
-| --------- | ---------- | ----------- | ----------- |
-| `--help` | `-h` | `-?` | Show help information |
+| Option | Description |
+| ------ | ----------- |
+| `--help`<br/>`-h`<br/>`-?` | Show help information |
 
