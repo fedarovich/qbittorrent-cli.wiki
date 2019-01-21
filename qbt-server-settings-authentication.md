@@ -18,15 +18,15 @@ qbt server settings auth [options] [command]
 
 | Option | Description |
 | ------ | ----------- |
-| `--server-username <`*`USERNAME`*`>`<br/>`-u <`*`USERNAME`*`>`<br/> | qBittorrent web interface username. |
-| `--server-password <`*`PASSWORD`*`>`<br/>`-p <`*`PASSWORD`*`>`<br/> | qBittorrent web interface password. |
-| `--ask-server-password`<br/>`-P`<br/> | Ask for qBittorrent web interface password. |
-| `--bypass-local <`*`BOOL`*`>`<br/>`-l <`*`BOOL`*`>`<br/> | Bypass authentication on localhost |
-| `--bypass-whitelist <`*`BOOL`*`>`<br/>`-w <`*`BOOL`*`>`<br/> | Bypass authentication on whitelist |
-| `--url <`*`SERVER_URL`*`>`<br/><br/> | QBittorrent Server URL |
-| `--username <`*`USERNAME`*`>`<br/><br/> | User name |
-| `--password <`*`PASSWORD`*`>`<br/><br/> | User password |
-| `--ask-for-password`<br/><br/> | Ask the user to enter a password in a secure way. |
+| `--server-username `*` <USERNAME>`*` `<br/>`-u `*` <USERNAME>`*` ` | qBittorrent web interface username. |
+| `--server-password `*` <PASSWORD>`*` `<br/>`-p `*` <PASSWORD>`*` ` | qBittorrent web interface password. |
+| `--ask-server-password`<br/>`-P` | Ask for qBittorrent web interface password. |
+| `--bypass-local `*` <BOOL>`*` `<br/>`-l `*` <BOOL>`*` ` | Bypass authentication on localhost |
+| `--bypass-whitelist `*` <BOOL>`*` `<br/>`-w `*` <BOOL>`*` ` | Bypass authentication on whitelist |
+| `--url `*` <SERVER_URL>`*` ` | QBittorrent Server URL |
+| `--username `*` <USERNAME>`*` ` | User name |
+| `--password `*` <PASSWORD>`*` ` | User password |
+| `--ask-for-password` | Ask the user to enter a password in a secure way. |
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 
 

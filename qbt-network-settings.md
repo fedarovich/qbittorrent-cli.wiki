@@ -14,7 +14,7 @@ qbt network settings [options]
 
 | Option | Description |
 | ------ | ----------- |
-| `--use-default-credentials <`*`BOOL`*`>`<br/>`-d <`*`BOOL`*`>`<br/> | Use your current domain credentials to authenticate. |
-| `--ignore-certificate-errors <`*`BOOL`*`>`<br/>`-i <`*`BOOL`*`>`<br/> | Ignore certificate validation errors. WARNING: Settings this property to TRUE can be dangerous! |
+| `--use-default-credentials `*` <BOOL>`*` `<br/>`-d `*` <BOOL>`*` ` | Use your current domain credentials to authenticate. |
+| `--ignore-certificate-errors `*` <BOOL>`*` `<br/>`-i `*` <BOOL>`*` ` | Ignore certificate validation errors. WARNING: Settings this property to TRUE can be dangerous! |
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 

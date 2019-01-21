@@ -21,6 +21,6 @@ qbt inspect file [arguments] [options]
 
 | Option | Description |
 | ------ | ----------- |
-| `--strict`<br/>`-s`<br/> | Enables strict parsing mode. |
+| `--strict`<br/>`-s` | Enables strict parsing mode. |
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 

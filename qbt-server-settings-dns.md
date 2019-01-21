@@ -14,16 +14,16 @@ qbt server settings dns [options]
 
 | Option | Description |
 | ------ | ----------- |
-| `--enabled <`*`BOOL`*`>`<br/>`-e <`*`BOOL`*`>`<br/> | Enable/disable dynamic DNS |
-| `--service <`*`SERVICE`*`>`<br/>`-s <`*`SERVICE`*`>`<br/> | Dynamic DNS service (DynDNS|NoIP) |
-| `--domain <`*`NAME`*`>`<br/>`-d <`*`NAME`*`>`<br/> | Domain name |
-| `--dns-username <`*`USERNAME`*`>`<br/>`-u <`*`USERNAME`*`>`<br/> | Dynamic DNS username |
-| `--dns-password <`*`PASSWORD`*`>`<br/>`-p <`*`PASSWORD`*`>`<br/> | Dynamic DNS password |
-| `--ask-dns-password`<br/>`-P`<br/> | Ask user to enter dynamic DNS password |
-| `--url <`*`SERVER_URL`*`>`<br/><br/> | QBittorrent Server URL |
-| `--username <`*`USERNAME`*`>`<br/><br/> | User name |
-| `--password <`*`PASSWORD`*`>`<br/><br/> | User password |
-| `--ask-for-password`<br/><br/> | Ask the user to enter a password in a secure way. |
+| `--enabled `*` <BOOL>`*` `<br/>`-e `*` <BOOL>`*` ` | Enable/disable dynamic DNS |
+| `--service `*` <SERVICE>`*` `<br/>`-s `*` <SERVICE>`*` ` | Dynamic DNS service (DynDNS|NoIP) |
+| `--domain `*` <NAME>`*` `<br/>`-d `*` <NAME>`*` ` | Domain name |
+| `--dns-username `*` <USERNAME>`*` `<br/>`-u `*` <USERNAME>`*` ` | Dynamic DNS username |
+| `--dns-password `*` <PASSWORD>`*` `<br/>`-p `*` <PASSWORD>`*` ` | Dynamic DNS password |
+| `--ask-dns-password`<br/>`-P` | Ask user to enter dynamic DNS password |
+| `--url `*` <SERVER_URL>`*` ` | QBittorrent Server URL |
+| `--username `*` <USERNAME>`*` ` | User name |
+| `--password `*` <PASSWORD>`*` ` | User password |
+| `--ask-for-password` | Ask the user to enter a password in a secure way. |
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 
 ### Details

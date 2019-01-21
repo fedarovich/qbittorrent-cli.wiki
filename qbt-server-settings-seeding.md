@@ -14,15 +14,15 @@ qbt server settings seeding [options]
 
 | Option | Description |
 | ------ | ----------- |
-| `--max-ratio-enabled <`*`BOOL`*`>`<br/>`-R <`*`BOOL`*`>`<br/> | Enable/disable maximal ratio limit |
-| `--max-ratio <`*`VALUE`*`>`<br/>`-r <`*`VALUE`*`>`<br/> | Maximal ratio |
-| `--max-seeding-time-enabled <`*`BOOL`*`>`<br/>`-S <`*`BOOL`*`>`<br/> | Enable/disable maximal seeding time limit |
-| `--max-seeding-time <`*`MINUTES`*`>`<br/>`-s <`*`MINUTES`*`>`<br/> | Maximal seeding time in minutes |
-| `--action <`*`ACTION`*`>`<br/>`-a <`*`ACTION`*`>`<br/> | Action to perform when maximal ratio or seeding time limit is reached (Pause|Remove) |
-| `--url <`*`SERVER_URL`*`>`<br/><br/> | QBittorrent Server URL |
-| `--username <`*`USERNAME`*`>`<br/><br/> | User name |
-| `--password <`*`PASSWORD`*`>`<br/><br/> | User password |
-| `--ask-for-password`<br/><br/> | Ask the user to enter a password in a secure way. |
+| `--max-ratio-enabled `*` <BOOL>`*` `<br/>`-R `*` <BOOL>`*` ` | Enable/disable maximal ratio limit |
+| `--max-ratio `*` <VALUE>`*` `<br/>`-r `*` <VALUE>`*` ` | Maximal ratio |
+| `--max-seeding-time-enabled `*` <BOOL>`*` `<br/>`-S `*` <BOOL>`*` ` | Enable/disable maximal seeding time limit |
+| `--max-seeding-time `*` <MINUTES>`*` `<br/>`-s `*` <MINUTES>`*` ` | Maximal seeding time in minutes |
+| `--action `*` <ACTION>`*` `<br/>`-a `*` <ACTION>`*` ` | Action to perform when maximal ratio or seeding time limit is reached (Pause|Remove) |
+| `--url `*` <SERVER_URL>`*` ` | QBittorrent Server URL |
+| `--username `*` <USERNAME>`*` ` | User name |
+| `--password `*` <PASSWORD>`*` ` | User password |
+| `--ask-for-password` | Ask the user to enter a password in a secure way. |
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 
 ### Details

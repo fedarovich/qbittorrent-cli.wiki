@@ -14,15 +14,15 @@ qbt server settings queue [options]
 
 | Option | Description |
 | ------ | ----------- |
-| `--queueing <`*`BOOL`*`>`<br/>`-q <`*`BOOL`*`>`<br/> | Enable/disable torrent queueing |
-| `--max-downloads <`*`COUNT`*`>`<br/>`-d <`*`COUNT`*`>`<br/> | Maximum active downloads |
-| `--max-torrents <`*`COUNT`*`>`<br/>`-t <`*`COUNT`*`>`<br/> | Maximum active torrents |
-| `--max-uploads <`*`COUNT`*`>`<br/>`-u <`*`COUNT`*`>`<br/> | Maximum active uploads |
-| `--no-slow <`*`BOOL`*`>`<br/>`-n <`*`BOOL`*`>`<br/> | Do not count slow torrents in these limits |
-| `--url <`*`SERVER_URL`*`>`<br/><br/> | QBittorrent Server URL |
-| `--username <`*`USERNAME`*`>`<br/><br/> | User name |
-| `--password <`*`PASSWORD`*`>`<br/><br/> | User password |
-| `--ask-for-password`<br/><br/> | Ask the user to enter a password in a secure way. |
+| `--queueing `*` <BOOL>`*` `<br/>`-q `*` <BOOL>`*` ` | Enable/disable torrent queueing |
+| `--max-downloads `*` <COUNT>`*` `<br/>`-d `*` <COUNT>`*` ` | Maximum active downloads |
+| `--max-torrents `*` <COUNT>`*` `<br/>`-t `*` <COUNT>`*` ` | Maximum active torrents |
+| `--max-uploads `*` <COUNT>`*` `<br/>`-u `*` <COUNT>`*` ` | Maximum active uploads |
+| `--no-slow `*` <BOOL>`*` `<br/>`-n `*` <BOOL>`*` ` | Do not count slow torrents in these limits |
+| `--url `*` <SERVER_URL>`*` ` | QBittorrent Server URL |
+| `--username `*` <USERNAME>`*` ` | User name |
+| `--password `*` <PASSWORD>`*` ` | User password |
+| `--ask-for-password` | Ask the user to enter a password in a secure way. |
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 
 ### Details

@@ -12,7 +12,7 @@ qbt [options] [command]
 
 | Option | Description |
 | ------ | ----------- |
-| `--version`<br/><br/> | Show version information |
+| `--version` | Show version information |
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 
 
