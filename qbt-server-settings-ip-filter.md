@@ -18,12 +18,12 @@ qbt server settings ipfilter [options] [command]
 
 | Option | Description |
 | ------ | ----------- |
-| `--enabled `*` <BOOL>`*` `<br/>`-e `*` <BOOL>`*` ` | Enables/disables IP filter |
-| `--filter `*` <PATH>`*` `<br/>`-f `*` <PATH>`*` ` | Filter path (.dat, .p2p, .p2b) |
-| `--filter-trackers `*` <BOOL>`*` `<br/>`-t `*` <BOOL>`*` ` | Apply filter to trackers |
-| `--url `*` <SERVER_URL>`*` ` | QBittorrent Server URL |
-| `--username `*` <USERNAME>`*` ` | User name |
-| `--password `*` <PASSWORD>`*` ` | User password |
+| `--enabled `*`<BOOL>`*` `<br/>`-e `*`<BOOL>`*` ` | Enables/disables IP filter |
+| `--filter `*`<PATH>`*` `<br/>`-f `*`<PATH>`*` ` | Filter path (.dat, .p2p, .p2b) |
+| `--filter-trackers `*`<BOOL>`*` `<br/>`-t `*`<BOOL>`*` ` | Apply filter to trackers |
+| `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
+| `--username `*`<USERNAME>`*` ` | User name |
+| `--password `*`<PASSWORD>`*` ` | User password |
 | `--ask-for-password` | Ask the user to enter a password in a secure way. |
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 

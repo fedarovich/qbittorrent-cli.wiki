@@ -23,10 +23,10 @@ qbt server settings monitored-folder add [arguments] [options]
 | ------ | ----------- |
 | `--save-to-monitored`<br/>`-m` | Save to monitored folder. |
 | `--save-to-default`<br/>`-d` | Save to default folder. |
-| `--save-to `*` <PATH>`*` `<br/>`-s `*` <PATH>`*` ` | Save to the specified path. |
-| `--url `*` <SERVER_URL>`*` ` | QBittorrent Server URL |
-| `--username `*` <USERNAME>`*` ` | User name |
-| `--password `*` <PASSWORD>`*` ` | User password |
+| `--save-to `*`<PATH>`*` `<br/>`-s `*`<PATH>`*` ` | Save to the specified path. |
+| `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
+| `--username `*`<USERNAME>`*` ` | User name |
+| `--password `*`<PASSWORD>`*` ` | User password |
 | `--ask-for-password` | Ask the user to enter a password in a secure way. |
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 

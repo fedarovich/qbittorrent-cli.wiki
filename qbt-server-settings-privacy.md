@@ -14,14 +14,14 @@ qbt server settings privacy [options]
 
 | Option | Description |
 | ------ | ----------- |
-| `--dht `*` <BOOL>`*` `<br/>`-d `*` <BOOL>`*` ` | Enable/disable DHT |
-| `--pex `*` <BOOL>`*` `<br/>`-p `*` <BOOL>`*` ` | Enable/disable Peer Exchange |
-| `--lpd `*` <BOOL>`*` `<br/>`-l `*` <BOOL>`*` ` | Enable/disable Local Peer Discovery |
-| `--encryption `*` <MODE>`*` `<br/>`-e `*` <MODE>`*` ` | Encryption mode (ForceOff|Prefer|ForceOn) |
-| `--anonymous `*` <BOOL>`*` `<br/>`-a `*` <BOOL>`*` ` | Enable/disable anonymous mode |
-| `--url `*` <SERVER_URL>`*` ` | QBittorrent Server URL |
-| `--username `*` <USERNAME>`*` ` | User name |
-| `--password `*` <PASSWORD>`*` ` | User password |
+| `--dht `*`<BOOL>`*` `<br/>`-d `*`<BOOL>`*` ` | Enable/disable DHT |
+| `--pex `*`<BOOL>`*` `<br/>`-p `*`<BOOL>`*` ` | Enable/disable Peer Exchange |
+| `--lpd `*`<BOOL>`*` `<br/>`-l `*`<BOOL>`*` ` | Enable/disable Local Peer Discovery |
+| `--encryption `*`<MODE>`*` `<br/>`-e `*`<MODE>`*` ` | Encryption mode (ForceOff|Prefer|ForceOn) |
+| `--anonymous `*`<BOOL>`*` `<br/>`-a `*`<BOOL>`*` ` | Enable/disable anonymous mode |
+| `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
+| `--username `*`<USERNAME>`*` ` | User name |
+| `--password `*`<PASSWORD>`*` ` | User password |
 | `--ask-for-password` | Ask the user to enter a password in a secure way. |
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 

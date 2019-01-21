@@ -14,10 +14,10 @@ qbt network credentials add [options]
 
 | Option | Description |
 | ------ | ----------- |
-| `--url `*` <URL>`*` ` | URL |
-| `--auth-type `*` <AUTH_TYPE>`*` `<br/>`-a `*` <AUTH_TYPE>`*` ` | Authentication type |
-| `--username `*` <USERNAME>`*` `<br/>`-u `*` <USERNAME>`*` ` | Username |
-| `--password `*` <PASSWORD>`*` `<br/>`-p `*` <PASSWORD>`*` ` | Password |
-| `--domain `*` <DOMAIN>`*` `<br/>`-d `*` <DOMAIN>`*` ` | Domain |
+| `--url `*`<URL>`*` ` | URL |
+| `--auth-type `*`<AUTH_TYPE>`*` `<br/>`-a `*`<AUTH_TYPE>`*` ` | Authentication type |
+| `--username `*`<USERNAME>`*` `<br/>`-u `*`<USERNAME>`*` ` | Username |
+| `--password `*`<PASSWORD>`*` `<br/>`-p `*`<PASSWORD>`*` ` | Password |
+| `--domain `*`<DOMAIN>`*` `<br/>`-d `*`<DOMAIN>`*` ` | Domain |
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 

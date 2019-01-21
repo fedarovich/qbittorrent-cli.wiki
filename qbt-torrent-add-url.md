@@ -21,20 +21,20 @@ qbt torrent add url [arguments] [options]
 
 | Option | Description |
 | ------ | ----------- |
-| `--folder `*` <PATH>`*` `<br/>`-f `*` <PATH>`*` ` | Download folder. |
-| `--cookie `*` <COOKIE>`*` ` | Cookie sent to download the .torrent file. |
-| `--category `*` <CATEGORY>`*` `<br/>`-c `*` <CATEGORY>`*` ` | Category for the torrent. |
+| `--folder `*`<PATH>`*` `<br/>`-f `*`<PATH>`*` ` | Download folder. |
+| `--cookie `*`<COOKIE>`*` ` | Cookie sent to download the .torrent file. |
+| `--category `*`<CATEGORY>`*` `<br/>`-c `*`<CATEGORY>`*` ` | Category for the torrent. |
 | `--paused`<br/>`-p` | Add torrents in the paused state. |
 | `--no-check` | Skip hash checking. |
-| `--create-root-folder `*` <BOOL>`*` ` | Create root folder (true/false). |
-| `--rename `*` <NEW_NAME>`*` `<br/>`-r `*` <NEW_NAME>`*` ` | Rename torrent |
-| `--upload-limit `*` <LIMIT>`*` `<br/>`-u `*` <LIMIT>`*` ` | Set torrent upload speed limit (bytes/second). |
-| `--download-limit `*` <LIMIT>`*` `<br/>`-d `*` <LIMIT>`*` ` | Set torrent upload speed limit (bytes/second). |
+| `--create-root-folder `*`<BOOL>`*` ` | Create root folder (true/false). |
+| `--rename `*`<NEW_NAME>`*` `<br/>`-r `*`<NEW_NAME>`*` ` | Rename torrent |
+| `--upload-limit `*`<LIMIT>`*` `<br/>`-u `*`<LIMIT>`*` ` | Set torrent upload speed limit (bytes/second). |
+| `--download-limit `*`<LIMIT>`*` `<br/>`-d `*`<LIMIT>`*` ` | Set torrent upload speed limit (bytes/second). |
 | `--sequential`<br/>`-s` | Enable sequential download. |
 | `--first-last-prio` | Prioritize download of the first and the last pieces. |
-| `--url `*` <SERVER_URL>`*` ` | QBittorrent Server URL |
-| `--username `*` <USERNAME>`*` ` | User name |
-| `--password `*` <PASSWORD>`*` ` | User password |
+| `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
+| `--username `*`<USERNAME>`*` ` | User name |
+| `--password `*`<PASSWORD>`*` ` | User password |
 | `--ask-for-password` | Ask the user to enter a password in a secure way. |
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 

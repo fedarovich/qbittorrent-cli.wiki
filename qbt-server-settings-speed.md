@@ -14,19 +14,19 @@ qbt server settings speed [options]
 
 | Option | Description |
 | ------ | ----------- |
-| `--download `*` <SPEED>`*` `<br/>`-d `*` <SPEED>`*` ` | Download speed limit (bytes/s). Pass 0 to disable the limit. |
-| `--upload `*` <SPEED>`*` `<br/>`-u `*` <SPEED>`*` ` | Upload speed limit (bytes/s). Pass 0 to disable the limit. |
-| `--alt-download `*` <SPEED>`*` `<br/>`-D `*` <SPEED>`*` ` | Alternative download speed limit (bytes/s). Pass 0 to disable the limit. |
-| `--alt-upload `*` <SPEED>`*` `<br/>`-U `*` <SPEED>`*` ` | Alternative upload speed limit (bytes/s). Pass 0 to disable the limit. |
-| `--enable-scheduler `*` <BOOL>`*` `<br/>`-s `*` <BOOL>`*` ` | Apply alternative limits with scheduler |
-| `--from `*` <TIME>`*` `<br/>`-f `*` <TIME>`*` ` | Apply alternative limits from time. Use either your local format or HH:mm |
-| `--to `*` <TIME>`*` `<br/>`-t `*` <TIME>`*` ` | Apply alternative limits to time. Use either your local format or HH:mm |
-| `--day `*` <DAY>`*` `<br/>`-S `*` <DAY>`*` ` | Apply alternative limits on day (Every|Weekday|Weekend|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) |
-| `--limit-utp `*` <BOOL>`*` `<br/>`-m `*` <BOOL>`*` ` | Apply rate limit to uTP protocol |
-| `--limit-tcp `*` <BOOL>`*` `<br/>`-o `*` <BOOL>`*` ` | Apply rate limit to TCP overhead |
-| `--url `*` <SERVER_URL>`*` ` | QBittorrent Server URL |
-| `--username `*` <USERNAME>`*` ` | User name |
-| `--password `*` <PASSWORD>`*` ` | User password |
+| `--download `*`<SPEED>`*` `<br/>`-d `*`<SPEED>`*` ` | Download speed limit (bytes/s). Pass 0 to disable the limit. |
+| `--upload `*`<SPEED>`*` `<br/>`-u `*`<SPEED>`*` ` | Upload speed limit (bytes/s). Pass 0 to disable the limit. |
+| `--alt-download `*`<SPEED>`*` `<br/>`-D `*`<SPEED>`*` ` | Alternative download speed limit (bytes/s). Pass 0 to disable the limit. |
+| `--alt-upload `*`<SPEED>`*` `<br/>`-U `*`<SPEED>`*` ` | Alternative upload speed limit (bytes/s). Pass 0 to disable the limit. |
+| `--enable-scheduler `*`<BOOL>`*` `<br/>`-s `*`<BOOL>`*` ` | Apply alternative limits with scheduler |
+| `--from `*`<TIME>`*` `<br/>`-f `*`<TIME>`*` ` | Apply alternative limits from time. Use either your local format or HH:mm |
+| `--to `*`<TIME>`*` `<br/>`-t `*`<TIME>`*` ` | Apply alternative limits to time. Use either your local format or HH:mm |
+| `--day `*`<DAY>`*` `<br/>`-S `*`<DAY>`*` ` | Apply alternative limits on day (Every|Weekday|Weekend|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) |
+| `--limit-utp `*`<BOOL>`*` `<br/>`-m `*`<BOOL>`*` ` | Apply rate limit to uTP protocol |
+| `--limit-tcp `*`<BOOL>`*` `<br/>`-o `*`<BOOL>`*` ` | Apply rate limit to TCP overhead |
+| `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
+| `--username `*`<USERNAME>`*` ` | User name |
+| `--password `*`<PASSWORD>`*` ` | User password |
 | `--ask-for-password` | Ask the user to enter a password in a secure way. |
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 

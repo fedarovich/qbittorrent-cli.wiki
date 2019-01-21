@@ -21,10 +21,10 @@ qbt torrent limit download [arguments] [options]
 
 | Option | Description |
 | ------ | ----------- |
-| `--set `*` <VALUE>`*` `<br/>`-s `*` <VALUE>`*` ` | The download speed limit in bytes/s to set. Pass 0 to remove the limit. |
-| `--url `*` <SERVER_URL>`*` ` | QBittorrent Server URL |
-| `--username `*` <USERNAME>`*` ` | User name |
-| `--password `*` <PASSWORD>`*` ` | User password |
+| `--set `*`<VALUE>`*` `<br/>`-s `*`<VALUE>`*` ` | The download speed limit in bytes/s to set. Pass 0 to remove the limit. |
+| `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
+| `--username `*`<USERNAME>`*` ` | User name |
+| `--password `*`<PASSWORD>`*` ` | User password |
 | `--ask-for-password` | Ask the user to enter a password in a secure way. |
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 

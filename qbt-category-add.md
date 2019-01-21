@@ -21,10 +21,10 @@ qbt category add [arguments] [options]
 
 | Option | Description |
 | ------ | ----------- |
-| `--save-path `*` <PATH>`*` `<br/>`-s `*` <PATH>`*` ` | The save path for the category. Requires qBittorrent 4.1.3 or later. |
-| `--url `*` <SERVER_URL>`*` ` | QBittorrent Server URL |
-| `--username `*` <USERNAME>`*` ` | User name |
-| `--password `*` <PASSWORD>`*` ` | User password |
+| `--save-path `*`<PATH>`*` `<br/>`-s `*`<PATH>`*` ` | The save path for the category. Requires qBittorrent 4.1.3 or later. |
+| `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
+| `--username `*`<USERNAME>`*` ` | User name |
+| `--password `*`<PASSWORD>`*` ` | User password |
 | `--ask-for-password` | Ask the user to enter a password in a secure way. |
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 

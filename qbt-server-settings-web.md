@@ -14,18 +14,18 @@ qbt server settings web [options]
 
 | Option | Description |
 | ------ | ----------- |
-| `--lang `*` <LANGUAGE>`*` `<br/>`-l `*` <LANGUAGE>`*` ` | Web UI language |
-| `--address `*` <ADDRESS>`*` `<br/>`-a `*` <ADDRESS>`*` ` | Web interface address. Pass empty string to listen on any address. |
-| `--port `*` <PORT>`*` `<br/>`-p `*` <PORT>`*` ` | Web interface port |
-| `--domain `*` <DOMAIN>`*` `<br/>`-d `*` <DOMAIN>`*` ` | Web interface domain. Pass empty string to listen on any domain. |
-| `--upnp `*` <BOOL>`*` `<br/>`-u `*` <BOOL>`*` ` | Use UPnP/NAT-PMP |
-| `--https `*` <BOOL>`*` `<br/>`-s `*` <BOOL>`*` ` | Use HTTPS |
-| `--cert `*` <PATH>`*` `<br/>`-c `*` <PATH>`*` ` | X509 certificate path. The certificate can be in PEM (.pem, .crt, .cer) format. |
-| `--key `*` <PATH>`*` `<br/>`-k `*` <PATH>`*` ` | X509 certificate key path. The key must be in PEM (.key) format without encryption. |
-| `--key-password `*` <PASSWORD>`*` `<br/>`-P `*` <PASSWORD>`*` ` | X509 certificate key password. |
-| `--url `*` <SERVER_URL>`*` ` | QBittorrent Server URL |
-| `--username `*` <USERNAME>`*` ` | User name |
-| `--password `*` <PASSWORD>`*` ` | User password |
+| `--lang `*`<LANGUAGE>`*` `<br/>`-l `*`<LANGUAGE>`*` ` | Web UI language |
+| `--address `*`<ADDRESS>`*` `<br/>`-a `*`<ADDRESS>`*` ` | Web interface address. Pass empty string to listen on any address. |
+| `--port `*`<PORT>`*` `<br/>`-p `*`<PORT>`*` ` | Web interface port |
+| `--domain `*`<DOMAIN>`*` `<br/>`-d `*`<DOMAIN>`*` ` | Web interface domain. Pass empty string to listen on any domain. |
+| `--upnp `*`<BOOL>`*` `<br/>`-u `*`<BOOL>`*` ` | Use UPnP/NAT-PMP |
+| `--https `*`<BOOL>`*` `<br/>`-s `*`<BOOL>`*` ` | Use HTTPS |
+| `--cert `*`<PATH>`*` `<br/>`-c `*`<PATH>`*` ` | X509 certificate path. The certificate can be in PEM (.pem, .crt, .cer) format. |
+| `--key `*`<PATH>`*` `<br/>`-k `*`<PATH>`*` ` | X509 certificate key path. The key must be in PEM (.key) format without encryption. |
+| `--key-password `*`<PASSWORD>`*` `<br/>`-P `*`<PASSWORD>`*` ` | X509 certificate key password. |
+| `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
+| `--username `*`<USERNAME>`*` ` | User name |
+| `--password `*`<PASSWORD>`*` ` | User password |
 | `--ask-for-password` | Ask the user to enter a password in a secure way. |
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 
