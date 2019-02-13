@@ -13,6 +13,10 @@ qbt server settings email [options]
 qbt server settings e-mail [options]
 ```
 
+```
+qbt server settings mail [options]
+```
+
 
 ### Options
 
@@ -20,6 +24,7 @@ qbt server settings e-mail [options]
 | ------ | ----------- |
 | `--enabled `*`<BOOL>`*` `<br/>`-e `*`<BOOL>`*` ` | Enables/disables e-mail notifications. |
 | `--address `*`<ADDRESS>`*` `<br/>`-a `*`<ADDRESS>`*` ` | E-mail address. |
+| `--from `*`<ADDRESS>`*` `<br/>`-f `*`<ADDRESS>`*` ` | From e-mail address. Requires qBittorrent 4.1.5 or later. |
 | `--smtp `*`<SERVER>`*` `<br/>`-s `*`<SERVER>`*` ` | SMTP server URL. |
 | `--ssl `*`<BOOL>`*` `<br/>`-S `*`<BOOL>`*` ` | Enables/disable SSL for sending e-mails. |
 | `--smtp-auth `*`<BOOL>`*` `<br/>`-A `*`<BOOL>`*` ` | Enables/disables sending credentials to SMTP server. |

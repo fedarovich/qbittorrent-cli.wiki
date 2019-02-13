@@ -24,6 +24,7 @@ qbt server settings speed [options]
 | `--day `*`<DAY>`*` `<br/>`-S `*`<DAY>`*` ` | Apply alternative limits on day (Every|Weekday|Weekend|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) |
 | `--limit-utp `*`<BOOL>`*` `<br/>`-m `*`<BOOL>`*` ` | Apply rate limit to uTP protocol |
 | `--limit-tcp `*`<BOOL>`*` `<br/>`-o `*`<BOOL>`*` ` | Apply rate limit to TCP overhead |
+| `--limit-lan `*`<BOOL>`*` `<br/>`-l `*`<BOOL>`*` ` | Apply rate limit to peers on LAN |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |

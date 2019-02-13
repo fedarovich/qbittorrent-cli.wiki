@@ -21,6 +21,7 @@ qbt torrent tracker list [arguments] [options]
 
 | Option | Description |
 | ------ | ----------- |
+| `--sticky`<br/>`-s` | Include "sticky tracker": DHT, PeX, LSD. |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |

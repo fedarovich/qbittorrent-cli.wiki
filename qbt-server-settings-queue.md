@@ -19,6 +19,9 @@ qbt server settings queue [options]
 | `--max-torrents `*`<COUNT>`*` `<br/>`-t `*`<COUNT>`*` ` | Maximum active torrents |
 | `--max-uploads `*`<COUNT>`*` `<br/>`-u `*`<COUNT>`*` ` | Maximum active uploads |
 | `--no-slow `*`<BOOL>`*` `<br/>`-n `*`<BOOL>`*` ` | Do not count slow torrents in these limits |
+| `--slow-download-rate `*`<VALUE>`*` `<br/>`-D `*`<VALUE>`*` ` | Slow download rate threshold (KiB/S) |
+| `--slow-upload-rate `*`<VALUE>`*` `<br/>`-U `*`<VALUE>`*` ` | Slow upload rate threshold (KiB/S) |
+| `--slow-inactivity-time `*`<VALUE>`*` `<br/>`-I `*`<VALUE>`*` ` | Torrent inactivity timeout (seconds) |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |

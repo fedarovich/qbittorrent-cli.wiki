@@ -23,6 +23,8 @@ qbt server settings web [options]
 | `--cert `*`<PATH>`*` `<br/>`-c `*`<PATH>`*` ` | X509 certificate path. The certificate can be in PEM (.pem, .crt, .cer) format. |
 | `--key `*`<PATH>`*` `<br/>`-k `*`<PATH>`*` ` | X509 certificate key path. The key must be in PEM (.key) format without encryption. |
 | `--key-password `*`<PASSWORD>`*` `<br/>`-P `*`<PASSWORD>`*` ` | X509 certificate key password. |
+| `--alt-ui `*`<BOOL>`*` `<br/>`-A `*`<BOOL>`*` ` | Enables/Disables alternative web UI. Requires qBittorrent 4.1.5 or later. |
+| `--alt-ui-path `*`<PATH>`*` `<br/>`-U `*`<PATH>`*` ` | Alternative web UI path. Requires qBittorrent 4.1.5 or later. |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |

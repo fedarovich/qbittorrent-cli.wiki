@@ -26,6 +26,8 @@ qbt torrent tracker [options] [command]
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
 | [add](qbt-torrent-tracker-add) |  | Adds trackers to the torrent. |
+| [delete](qbt-torrent-tracker-delete) |  | Deletes tracker from the torrent. |
+| [edit](qbt-torrent-tracker-edit) | change | Changes URL of the torrent tracker. |
 | [list](qbt-torrent-tracker-list) |  | Shows the torrent trackers. |
 
 

@@ -40,6 +40,7 @@ qbt torrent [options] [command]
 | [pieces](qbt-torrent-pieces) |  | Shows the torrent pieces' hashes and states. |
 | [priority](qbt-torrent-priority) |  | Changes torrent priority. |
 | [properties](qbt-torrent-properties) |  | Shows the torrent properties. |
+| [reannounce](qbt-torrent-reannounce) |  | Reannounces the torrent. |
 | [rename](qbt-torrent-rename) |  | Renames the torrent. |
 | [resume](qbt-torrent-resume) |  | Resumes the specified torrent or all torrents. |
 | [tracker](qbt-torrent-tracker) |  | Gets or adds torrent trackers. |

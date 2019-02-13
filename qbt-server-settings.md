@@ -26,10 +26,11 @@ qbt server settings [options] [command]
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
 | [authentication](qbt-server-settings-authentication) | auth | Manages authentication settings. |
+| [auto-tmm](qbt-server-settings-auto-tmm) | autotmm | Manages automatic torrent management mode (Auto TMM). |
 | [connection](qbt-server-settings-connection) |  | Manages connection settings. |
 | [dns](qbt-server-settings-dns) |  | Manages dynamic DNS settings. |
 | [downloads](qbt-server-settings-downloads) |  | Manages folders and options for downloads. |
-| [email](qbt-server-settings-email) | e-mail | Manages e-mail notifications. |
+| [email](qbt-server-settings-email) | e-mail<br/>mail | Manages e-mail notifications. |
 | [ip-filter](qbt-server-settings-ip-filter) | ipfilter | Manages IP filter. |
 | [monitored-folder](qbt-server-settings-monitored-folder) | monitoredfolder<br/>mf | Manages monitored folders. |
 | [privacy](qbt-server-settings-privacy) |  | Manages BitTorrent privacy settings. |

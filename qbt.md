@@ -24,6 +24,7 @@ qbt [options] [command]
 | [global](qbt-global) |  | Gets or sets global qBittorrent settings. |
 | [inspect](qbt-inspect) |  | Inspects the torrent. |
 | [network](qbt-network) |  | Configure network settings, credentials, etc. |
+| [rss](qbt-rss) |  | Manages RSS feeds and rules. |
 | [server](qbt-server) |  | Manage qBittorrent server. |
 | [settings](qbt-settings) |  | Gets or sets this application's settings. |
 | [torrent](qbt-torrent) |  | Manage torrents. |
