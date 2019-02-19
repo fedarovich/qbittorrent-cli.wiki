@@ -1,6 +1,6 @@
 # qBittorrent CLI packages
 
-qBittorrent CLI is a cross-platform application created using .Net Core 2.0, thus it can run on any platform .Net Core, .Net Framework or Mono supports.
+qBittorrent CLI is a cross-platform application created using .Net Core 2.1, thus it can run on any platform .Net Core, .Net Framework or Mono supports.
 
 There are three kinds of packages: **installer packages**, **platform-specific packages** and **platform-agnostic packages**.
 
