@@ -61,7 +61,7 @@ wget -qO- https://bintray.com/user/downloadSubjectPublicKey?username=fedarovich 
 sudo mv qbittorrent-cli.asc.gpg /etc/apt/trusted.gpg.d/
 ```
 #### Step 2. Add qBittorrent CLI repository.
-##### Ubuntu 18.04 (bionic), Mint 19.*x*
+##### Ubuntu 18.04 (bionic), Ubuntu 18.10 (cosmic), Mint 19.*x*
 ```bash
 wget -q https://repos.fedarovich.com/ubuntu/bionic/qbittorrent-cli.list
 sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
@@ -106,6 +106,10 @@ sudo zypper install qbittorrent-cli
 
 ### Fedora
 #### Step 1. Add qBittorrent CLI repository.
+##### Fedora 29
+```bash
+sudo dnf config-manager --add-repo https://repos.fedarovich.com/fedora/29/qbittorrent-cli.repo
+```
 ##### Fedora 28
 ```bash
 sudo dnf config-manager --add-repo https://repos.fedarovich.com/fedora/28/qbittorrent-cli.repo
