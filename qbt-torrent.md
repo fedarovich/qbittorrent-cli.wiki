@@ -43,6 +43,7 @@ qbt torrent [options] [command]
 | [reannounce](qbt-torrent-reannounce) |  | Reannounces the torrent. |
 | [rename](qbt-torrent-rename) |  | Renames the torrent. |
 | [resume](qbt-torrent-resume) |  | Resumes the specified torrent or all torrents. |
+| [share](qbt-torrent-share) | sharing<br/>seeding | Manages torrent sharing limits. |
 | [tracker](qbt-torrent-tracker) |  | Gets or adds torrent trackers. |
 | [web-seeds](qbt-torrent-web-seeds) | webseeds<br/>ws | Shows the torrent web seeds. |
 

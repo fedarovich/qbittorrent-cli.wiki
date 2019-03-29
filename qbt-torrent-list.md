@@ -48,4 +48,5 @@ Torrent Statuses in ST column:
   SU - Stalled Upload
   QC - Queued for Checking
   CR - Checking Resume Data
+  MV - Moving
    ? - Unknown
