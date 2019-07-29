@@ -92,16 +92,17 @@ sudo apt install qbittorrent-cli
 #### Step 1. Add qBittorrent CLI repository.
 ##### openSUSE Tumbleweed
 ```bash
-sudo zypper ar -cf -t YUM -r https://repos.fedarovich.com/opensuse/tw/qbittorrent-cli.repo
-```
-##### openSUSE Leap 42.*x*
-```bash
-sudo zypper ar -cf -t YUM -r https://repos.fedarovich.com/opensuse/42/qbittorrent-cli.repo
+sudo zypper ar -cf -r https://repos.fedarovich.com/opensuse/tw/qbittorrent-cli.repo
 ```
 ##### openSUSE Leap 15
 ```bash
 sudo zypper ar -cf -r https://repos.fedarovich.com/opensuse/15/qbittorrent-cli.repo
 ```
+##### openSUSE Leap 42.*x*
+```bash
+sudo zypper ar -cf -t YUM -r https://repos.fedarovich.com/opensuse/42/qbittorrent-cli.repo
+```
+
 #### Step 2. Install qBittorrent CLI
 ```bash
 sudo zypper install qbittorrent-cli
