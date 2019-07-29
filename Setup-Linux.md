@@ -36,6 +36,11 @@ sudo mv qbittorrent-cli.asc.gpg /etc/apt/trusted.gpg.d/
 ```
 
 #### Step 3. Add qBittorrent CLI repository.
+##### Debian 10.*x* (buster)
+```bash
+wget -q https://repos.fedarovich.com/debian/buster/qbittorrent-cli.list
+sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
+```
 ##### Debian 9.*x* (stretch)
 ```bash
 wget -q https://repos.fedarovich.com/debian/stretch/qbittorrent-cli.list
@@ -61,6 +66,11 @@ wget -qO- https://bintray.com/user/downloadSubjectPublicKey?username=fedarovich 
 sudo mv qbittorrent-cli.asc.gpg /etc/apt/trusted.gpg.d/
 ```
 #### Step 2. Add qBittorrent CLI repository.
+##### Ubuntu 19.04 (disco)
+```bash
+wget -q https://repos.fedarovich.com/ubuntu/disco/qbittorrent-cli.list
+sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
+```
 ##### Ubuntu 18.04 (bionic), Ubuntu 18.10 (cosmic), Mint 19.*x*
 ```bash
 wget -q https://repos.fedarovich.com/ubuntu/bionic/qbittorrent-cli.list
@@ -90,6 +100,10 @@ sudo apt install qbittorrent-cli
 
 ### openSUSE
 #### Step 1. Add qBittorrent CLI repository.
+##### openSUSE Tumbleweed
+```bash
+sudo zypper ar -cf -t YUM -r https://repos.fedarovich.com/opensuse/tw/qbittorrent-cli.repo
+```
 ##### openSUSE Leap 42.*x*
 ```bash
 sudo zypper ar -cf -t YUM -r https://repos.fedarovich.com/opensuse/42/qbittorrent-cli.repo
