@@ -121,6 +121,10 @@ sudo zypper install qbittorrent-cli
 
 ### Fedora
 #### Step 1. Add qBittorrent CLI repository.
+##### Fedora 30
+```bash
+sudo dnf config-manager --add-repo https://repos.fedarovich.com/fedora/30/qbittorrent-cli.repo
+```
 ##### Fedora 29
 ```bash
 sudo dnf config-manager --add-repo https://repos.fedarovich.com/fedora/29/qbittorrent-cli.repo
