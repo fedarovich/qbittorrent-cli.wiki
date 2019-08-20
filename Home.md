@@ -11,5 +11,6 @@ It can be useful for torrent management automation or if you just prefer using c
   * [Advanced Setup](Setup-Advanced-Packages)
 * Usage
   * [Getting Started](Getting-Started)
+  * [Output Formats](Output-Formats)
   * Settings
   * [Command reference](command-reference)

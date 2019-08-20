@@ -7,5 +7,6 @@
   * [Advanced Setup](Setup-Advanced-Packages)
 * Usage
   * [Getting Started](Getting-Started)
+  * [Output Formats](Output-Formats)
   * Settings
   * [Command reference](command-reference)
