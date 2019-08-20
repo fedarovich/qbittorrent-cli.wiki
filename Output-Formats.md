@@ -240,9 +240,7 @@ By default a comma (`,`) is used as a field delimiter but you can specify anothe
 Here is an example of output of the `torrent list --format json` command:
 ```
 Hash,Name,MagnetUri,Size,Progress,DownloadSpeed,UploadSpeed,Priority,ConnectedSeeds,TotalSeeds,ConnectedLeechers,TotalLeechers,Ratio,EstimatedTime,State,SequentialDownload,FirstLastPiecePrioritized,Category,SuperSeeding,ForceStart,SavePath,AddedOn,CompletionOn,CurrentTracker,DownloadLimit,UploadLimit,Downloaded,Uploaded,DownloadedInSession,UploadedInSession,IncompletedSize,CompletedSize,RatioLimit,LastSeenComplete,LastActivityTime,ActiveTime,AutomaticTorrentManagement,TotalSize
-
 ff3f0ea6f906b4b17b273b3228a53e7e441ec6e7,debian-10.0.0-amd64-xfce-CD-1.iso,magnet:?xt=urn:btih:ff3f0ea6f906b4b17b273b3228a53e7e441ec6e7&dn=debian-10.0.0-amd64-xfce-CD-1.iso&tr=http%3a%2f%2fbttracker.debian.org%3a6969%2fannounce,672137216,1,0,0,0,0,155,0,200,0.261835599306942,100.00:00:00,StalledUpload,False,False,,False,False,D:\Downloads\,07/29/2019 13:27:38,07/29/2019 13:29:32,http://bttracker.debian.org:6969/announce,,,679284022,177860739,0,180224,0,672137216,-2,08/20/2019 14:34:35,08/20/2019 14:20:04,8.19:16:59,False,672137216
-
 3ab528e8324ba52a44c7b1e39010340b3f04c696,manjaro-xfce-17.1.10-stable-x86_64.iso,magnet:?xt=urn:btih:3ab528e8324ba52a44c7b1e39010340b3f04c696&dn=manjaro-xfce-17.1.10-stable-x86_64.iso&tr=udp%3a%2f%2fmirror.strits.dk%3a6969&ws=http%3a%2f%2fonet.dl.osdn.jp%2fstorage%2fg%2fm%2fma%2fmanjaro%2fxfce%2f17.1.10%2fmanjaro-xfce-17.1.10-stable-x86_64.iso,1832333312,1,0,0,0,0,268,0,18,1.26640055208728,100.00:00:00,StalledUpload,False,False,Application,False,False,D:\Downloads\,05/31/2018 21:54:49,05/31/2018 22:00:02,,,,1847868693,2340141933,0,0,0,1832333312,-2,06/14/2018 19:23:24,08/20/2019 14:36:31,13.22:16:50,False,1832333312
 
 ```
@@ -272,7 +270,7 @@ Set the culture used for formatting dates, numbers, etc.
 
 Allowed values: *RFC 5646 standard identification for a language*
 
-Default value: *invariant culture*
+Default value: ` ` (*invariant culture*)
 
 > The examles of RFC 5646 tags are: `en`, `en-US`, `de-DE`
 
