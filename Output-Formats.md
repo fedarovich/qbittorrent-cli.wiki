@@ -253,9 +253,13 @@ Allowed values: *Any string*
 
 Default value: `,`
 
-> In order to use a colon as a delimeter, escape it with a backslash: `--format csv:delimiter=\:`
+> In order to use a colon as a delimeter, escape it with a backslash: 
+> <br/> **powershell:** `--format csv:delimiter=\:`
+> <br/> **bash:** `--format cvs:delimiter=\\:` or `--format 'cvs:delimiter=\:'`
 
-> In order to use a tab as a delimeter, use `\t` escape sequence: `--format csv:delimiter=\t`
+> In order to use a tab as a delimeter, use `\t` escape sequence:
+ > <br/> **powershell:** `--format csv:delimiter=\t` or ``--format csv:delimiter=`t``
+> <br/> **bash:** `--format cvs:delimiter=\\t` or `--format 'cvs:delimiter=\t'`
 
 #### quote
 Sets the quote character.
