@@ -31,4 +31,5 @@ qbt rss [options] [command]
 
 Run `qbt rss [command] --help` for more information about a command.
 ### Details
+
 This command is experimental. It may have errors and its behavior may change in future.

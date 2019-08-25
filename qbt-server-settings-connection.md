@@ -22,6 +22,7 @@ qbt server settings connection [options]
 | `--max-connections-per-torrent `*`<INT>`*` `<br/>`-c `*`<INT>`*` ` | Maximal number of connections per torrent. Use -1 to disable the limit. |
 | `--max-uploads `*`<INT>`*` `<br/>`-U `*`<INT>`*` ` | Maximal number of upload slots. Use -1 to disable the limit. |
 | `--max-uploads-per-torrent `*`<INT>`*` `<br/>`-u `*`<INT>`*` ` | Maximal number of upload slots per torrent. Use -1 to disable the limit. |
+| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list|csv|json|property |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |
@@ -31,3 +32,6 @@ qbt server settings connection [options]
 ### Details
 
 Run this command without options too see the current settings.
+
+See https://github.com/fedarovich/qbittorrent-cli/wiki/Output-Formats for more information about output formats.
+

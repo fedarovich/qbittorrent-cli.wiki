@@ -22,6 +22,7 @@ qbt server settings queue [options]
 | `--slow-download-rate `*`<VALUE>`*` `<br/>`-D `*`<VALUE>`*` ` | Slow download rate threshold (KiB/S) |
 | `--slow-upload-rate `*`<VALUE>`*` `<br/>`-U `*`<VALUE>`*` ` | Slow upload rate threshold (KiB/S) |
 | `--slow-inactivity-time `*`<VALUE>`*` `<br/>`-I `*`<VALUE>`*` ` | Torrent inactivity timeout (seconds) |
+| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list|csv|json|property |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |
@@ -31,3 +32,6 @@ qbt server settings queue [options]
 ### Details
 
 Run this command without options too see the current settings.
+
+See https://github.com/fedarovich/qbittorrent-cli/wiki/Output-Formats for more information about output formats.
+

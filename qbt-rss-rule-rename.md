@@ -29,4 +29,5 @@ qbt rss rule rename [arguments] [options]
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 
 ### Details
+
 This command is experimental. It may have errors and its behavior may change in future.

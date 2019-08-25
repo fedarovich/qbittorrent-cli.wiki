@@ -21,6 +21,7 @@ qbt server settings ipfilter [options] [command]
 | `--enabled `*`<BOOL>`*` `<br/>`-e `*`<BOOL>`*` ` | Enables/disables IP filter |
 | `--filter `*`<PATH>`*` `<br/>`-f `*`<PATH>`*` ` | Filter path (.dat, .p2p, .p2b) |
 | `--filter-trackers `*`<BOOL>`*` `<br/>`-t `*`<BOOL>`*` ` | Apply filter to trackers |
+| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list|csv|json|property |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |
@@ -42,3 +43,6 @@ Run `qbt server settings ip-filter [command] --help` for more information about 
 ### Details
 
 Run this command without options too see the current settings.
+
+See https://github.com/fedarovich/qbittorrent-cli/wiki/Output-Formats for more information about output formats.
+

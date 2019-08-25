@@ -20,6 +20,7 @@ qbt server settings dns [options]
 | `--dns-username `*`<USERNAME>`*` `<br/>`-u `*`<USERNAME>`*` ` | Dynamic DNS username |
 | `--dns-password `*`<PASSWORD>`*` `<br/>`-p `*`<PASSWORD>`*` ` | Dynamic DNS password |
 | `--ask-dns-password`<br/>`-P` | Ask user to enter dynamic DNS password |
+| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list|csv|json|property |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |
@@ -29,3 +30,6 @@ qbt server settings dns [options]
 ### Details
 
 Run this command without options too see the current settings.
+
+See https://github.com/fedarovich/qbittorrent-cli/wiki/Output-Formats for more information about output formats.
+

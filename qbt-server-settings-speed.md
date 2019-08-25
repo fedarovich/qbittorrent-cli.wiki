@@ -25,6 +25,7 @@ qbt server settings speed [options]
 | `--limit-utp `*`<BOOL>`*` `<br/>`-m `*`<BOOL>`*` ` | Apply rate limit to uTP protocol |
 | `--limit-tcp `*`<BOOL>`*` `<br/>`-o `*`<BOOL>`*` ` | Apply rate limit to TCP overhead |
 | `--limit-lan `*`<BOOL>`*` `<br/>`-l `*`<BOOL>`*` ` | Apply rate limit to peers on LAN |
+| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list|csv|json|property |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |
@@ -34,3 +35,6 @@ qbt server settings speed [options]
 ### Details
 
 Run this command without options too see the current settings.
+
+See https://github.com/fedarovich/qbittorrent-cli/wiki/Output-Formats for more information about output formats.
+

@@ -31,6 +31,7 @@ qbt server settings mail [options]
 | `--smtp-username`<br/>`-u` | SMTP server username. |
 | `--smtp-password`<br/>`-p` | SMTP server password. |
 | `--ask-smtp-password`<br/>`-P` | Ask user to enter SMTP server password. |
+| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list|csv|json|property |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |
@@ -40,3 +41,6 @@ qbt server settings mail [options]
 ### Details
 
 Run this command without options too see the current settings.
+
+See https://github.com/fedarovich/qbittorrent-cli/wiki/Output-Formats for more information about output formats.
+

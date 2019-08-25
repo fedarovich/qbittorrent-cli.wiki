@@ -19,6 +19,7 @@ qbt server settings seeding [options]
 | `--max-seeding-time-enabled `*`<BOOL>`*` `<br/>`-S `*`<BOOL>`*` ` | Enable/disable maximal seeding time limit |
 | `--max-seeding-time `*`<MINUTES>`*` `<br/>`-s `*`<MINUTES>`*` ` | Maximal seeding time in minutes |
 | `--action `*`<ACTION>`*` `<br/>`-a `*`<ACTION>`*` ` | Action to perform when maximal ratio or seeding time limit is reached (Pause|Remove) |
+| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list|csv|json|property |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |
@@ -28,3 +29,6 @@ qbt server settings seeding [options]
 ### Details
 
 Run this command without options too see the current settings.
+
+See https://github.com/fedarovich/qbittorrent-cli/wiki/Output-Formats for more information about output formats.
+

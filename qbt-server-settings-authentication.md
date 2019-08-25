@@ -23,6 +23,7 @@ qbt server settings auth [options] [command]
 | `--ask-server-password`<br/>`-P` | Ask for qBittorrent web interface password. |
 | `--bypass-local `*`<BOOL>`*` `<br/>`-l `*`<BOOL>`*` ` | Bypass authentication on localhost |
 | `--bypass-whitelist `*`<BOOL>`*` `<br/>`-w `*`<BOOL>`*` ` | Bypass authentication on whitelist |
+| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list|csv|json|property |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |
@@ -38,3 +39,9 @@ qbt server settings auth [options] [command]
 
 
 Run `qbt server settings authentication [command] --help` for more information about a command.
+### Details
+
+Run this command without options too see the current settings.
+
+See https://github.com/fedarovich/qbittorrent-cli/wiki/Output-Formats for more information about output formats.
+
