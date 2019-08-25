@@ -21,7 +21,7 @@ qbt torrent properties [arguments] [options]
 
 | Option | Description |
 | ------ | ----------- |
-| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list|csv|json|property |
+| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list \| csv \| json \| property |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |

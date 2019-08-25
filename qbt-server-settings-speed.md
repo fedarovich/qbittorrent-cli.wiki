@@ -21,11 +21,11 @@ qbt server settings speed [options]
 | `--enable-scheduler `*`<BOOL>`*` `<br/>`-s `*`<BOOL>`*` ` | Apply alternative limits with scheduler |
 | `--from `*`<TIME>`*` `<br/>`-f `*`<TIME>`*` ` | Apply alternative limits from time. Use either your local format or HH:mm |
 | `--to `*`<TIME>`*` `<br/>`-t `*`<TIME>`*` ` | Apply alternative limits to time. Use either your local format or HH:mm |
-| `--day `*`<DAY>`*` `<br/>`-S `*`<DAY>`*` ` | Apply alternative limits on day (Every|Weekday|Weekend|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) |
+| `--day `*`<DAY>`*` `<br/>`-S `*`<DAY>`*` ` | Apply alternative limits on day (Every \| Weekday \| Weekend \| Monday \| Tuesday \| Wednesday \| Thursday \| Friday \| Saturday \| Sunday) |
 | `--limit-utp `*`<BOOL>`*` `<br/>`-m `*`<BOOL>`*` ` | Apply rate limit to uTP protocol |
 | `--limit-tcp `*`<BOOL>`*` `<br/>`-o `*`<BOOL>`*` ` | Apply rate limit to TCP overhead |
 | `--limit-lan `*`<BOOL>`*` `<br/>`-l `*`<BOOL>`*` ` | Apply rate limit to peers on LAN |
-| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list|csv|json|property |
+| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list \| csv \| json \| property |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |

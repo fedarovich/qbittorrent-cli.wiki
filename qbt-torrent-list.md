@@ -15,13 +15,13 @@ qbt torrent list [options]
 | Option | Description |
 | ------ | ----------- |
 | `--verbose` | Displays verbose information. |
-| `--filter `*`<STATUS>`*` `<br/>`-f `*`<STATUS>`*` ` | Filter by status: all|downloading|completed|paused|active|inactive |
+| `--filter `*`<STATUS>`*` `<br/>`-f `*`<STATUS>`*` ` | Filter by status: all \| downloading \| completed \| paused \| active \| inactive |
 | `--category `*`<CATEGORY>`*` `<br/>`-c `*`<CATEGORY>`*` ` | Filter by category. |
 | `--sort `*`<PROPERTY>`*` `<br/>`-s `*`<PROPERTY>`*` ` | Sort by property. |
 | `--reverse`<br/>`-r` | Reverse the sort order. |
 | `--limit `*`<LIMIT>`*` `<br/>`-l `*`<LIMIT>`*` ` | Number of torrents to display. |
 | `--offset `*`<OFFSET>`*` `<br/>`-o `*`<OFFSET>`*` ` | Offset from the beginning of the list. |
-| `--format `*`<LIST_FORMAT>`*` `<br/>`-F `*`<LIST_FORMAT>`*` ` | Output format: table|list|csv|json |
+| `--format `*`<LIST_FORMAT>`*` `<br/>`-F `*`<LIST_FORMAT>`*` ` | Output format: table \| list \| csv \| json |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |

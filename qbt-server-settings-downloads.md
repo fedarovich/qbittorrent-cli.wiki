@@ -25,8 +25,8 @@ qbt server settings downloads [options]
 | `--autorun-enabled `*`<BOOL>`*` `<br/>`-A `*`<BOOL>`*` ` | Enable/disables running external program for the complete torrent. |
 | `--create-subfolder `*`<BOOL>`*` `<br/>`-S `*`<BOOL>`*` ` | Create subfolder for multi-file torrents |
 | `--add-paused `*`<BOOL>`*` `<br/>`-P `*`<BOOL>`*` ` | Add new torrents in paused state |
-| `--delete-torrent-file `*`<VALUE>`*` `<br/>`-d `*`<VALUE>`*` ` | Delete .torrent files after added (Never|IfAdded|Always) |
-| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list|csv|json|property |
+| `--delete-torrent-file `*`<VALUE>`*` `<br/>`-d `*`<VALUE>`*` ` | Delete .torrent files after added (Never \| IfAdded \| Always) |
+| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list \| csv \| json \| property |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |

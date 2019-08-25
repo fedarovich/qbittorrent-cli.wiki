@@ -22,7 +22,7 @@ qbt server settings autotmm [options]
 | `--retain-on-category-change `*`<BOOL>`*` `<br/>`-c `*`<BOOL>`*` ` | Retain auto TMM when category changes |
 | `--retain-on-default-save-path-change `*`<BOOL>`*` `<br/>`-d `*`<BOOL>`*` ` | Retain auto TMM when default save path changes |
 | `--retain-on-category-save-path-change `*`<BOOL>`*` `<br/>`-s `*`<BOOL>`*` ` | Retain auto TMM when category save path changes |
-| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list|csv|json|property |
+| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list \| csv \| json \| property |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |

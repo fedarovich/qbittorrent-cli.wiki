@@ -30,7 +30,7 @@ qbt rss rule update [arguments] [options]
 | `--smart-filter`<br/>`-F` | Enable/disable smart episode filter. |
 | `--ignore-days `*`<DAYS>`*` `<br/>`-d `*`<DAYS>`*` ` | Ignore subsequent rule matches. |
 | `--last-match `*`<DATE_TIME>`*` `<br/>`-l `*`<DATE_TIME>`*` ` | The rule last match time. |
-| `--paused `*`<VALUE>`*` `<br/>`-p `*`<VALUE>`*` ` | Add matched torrent in pause mode: (Auto|True|False). |
+| `--paused `*`<VALUE>`*` `<br/>`-p `*`<VALUE>`*` ` | Add matched torrent in pause mode: (Auto \| True \| False). |
 | `--contains `*`<STRING>`*` `<br/>`-i `*`<STRING>`*` ` | The substring that the torrent name must contain. |
 | `--not-contains `*`<STRING>`*` `<br/>`-x `*`<STRING>`*` ` | The substring that the torrent name must not contain |
 | `--episode-filter`<br/>`-f` | Episode filter definition, e.g. "1x01-;". |

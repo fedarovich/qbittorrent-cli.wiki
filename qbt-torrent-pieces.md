@@ -21,7 +21,7 @@ qbt torrent pieces [arguments] [options]
 
 | Option | Description |
 | ------ | ----------- |
-| `--display `*`<MODE>`*` `<br/>`-d `*`<MODE>`*` ` | Display Mode (FULL|HASHES|STATES|DIAGRAM). FULL is default |
+| `--display `*`<MODE>`*` `<br/>`-d `*`<MODE>`*` ` | Display Mode (FULL \| HASHES \| STATES \| DIAGRAM). FULL is default |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |

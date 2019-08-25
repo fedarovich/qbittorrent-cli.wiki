@@ -14,7 +14,7 @@ qbt server settings proxy [options]
 
 | Option | Description |
 | ------ | ----------- |
-| `--type `*`<TYPE>`*` `<br/>`-t `*`<TYPE>`*` ` | Proxy type (None|Http|HttpAuth|Socks4|Socks5|Socks5Auth) |
+| `--type `*`<TYPE>`*` `<br/>`-t `*`<TYPE>`*` ` | Proxy type (None \| Http \| HttpAuth \| Socks4 \| Socks5 \| Socks5Auth) |
 | `--address `*`<ADDRESS>`*` `<br/>`-a `*`<ADDRESS>`*` ` | Address |
 | `--port `*`<PORT>`*` ` | Port |
 | `--proxy-peer-connections `*`<BOOL>`*` `<br/>`-c `*`<BOOL>`*` ` | Use proxy for peer connections |
@@ -22,7 +22,7 @@ qbt server settings proxy [options]
 | `--proxy-username `*`<USERNAME>`*` `<br/>`-u `*`<USERNAME>`*` ` | Proxy username |
 | `--proxy-password `*`<PASSWORD>`*` `<br/>`-p `*`<PASSWORD>`*` ` | Proxy password |
 | `--ask-proxy-password`<br/>`-P` | Ask user to enter SMTP server password. |
-| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list|csv|json|property |
+| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list \| csv \| json \| property |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |

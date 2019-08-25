@@ -18,8 +18,8 @@ qbt server settings seeding [options]
 | `--max-ratio `*`<VALUE>`*` `<br/>`-r `*`<VALUE>`*` ` | Maximal ratio |
 | `--max-seeding-time-enabled `*`<BOOL>`*` `<br/>`-S `*`<BOOL>`*` ` | Enable/disable maximal seeding time limit |
 | `--max-seeding-time `*`<MINUTES>`*` `<br/>`-s `*`<MINUTES>`*` ` | Maximal seeding time in minutes |
-| `--action `*`<ACTION>`*` `<br/>`-a `*`<ACTION>`*` ` | Action to perform when maximal ratio or seeding time limit is reached (Pause|Remove) |
-| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list|csv|json|property |
+| `--action `*`<ACTION>`*` `<br/>`-a `*`<ACTION>`*` ` | Action to perform when maximal ratio or seeding time limit is reached (Pause \| Remove) |
+| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list \| csv \| json \| property |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |

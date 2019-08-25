@@ -29,9 +29,9 @@ qbt torrent seeding [arguments] [options]
 
 | Option | Description |
 | ------ | ----------- |
-| `--ratio-limit `*`<VALUE>`*` `<br/>`-r `*`<VALUE>`*` ` | Set the ratio limit (number|GLOBAL|NONE) |
-| `--time-limit `*`<VALUE>`*` `<br/>`-t `*`<VALUE>`*` ` | Set the seeding time limit ([d.]HH:mm[:ss]|GLOBAL|NONE) |
-| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list|csv|json|property |
+| `--ratio-limit `*`<VALUE>`*` `<br/>`-r `*`<VALUE>`*` ` | Set the ratio limit (number \| GLOBAL \| NONE) |
+| `--time-limit `*`<VALUE>`*` `<br/>`-t `*`<VALUE>`*` ` | Set the seeding time limit ([d.]HH:mm[:ss] \| GLOBAL \| NONE) |
+| `--format `*`<OBJECT_FORMAT>`*` `<br/>`-F `*`<OBJECT_FORMAT>`*` ` | Output format: list \| csv \| json \| property |
 | `--url `*`<SERVER_URL>`*` ` | QBittorrent Server URL |
 | `--username `*`<USERNAME>`*` ` | User name |
 | `--password `*`<PASSWORD>`*` ` | User password |
