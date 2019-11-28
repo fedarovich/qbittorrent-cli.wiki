@@ -14,3 +14,4 @@ It can be useful for torrent management automation or if you just prefer using c
   * [Output Formats](Output-Formats)
   * Settings
   * [Command reference](command-reference)
+* [Downloads](https://github.com/fedarovich/qbittorrent-cli/releases)
