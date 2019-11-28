@@ -10,4 +10,4 @@
   * [Output Formats](Output-Formats)
   * Settings
   * [Command reference](command-reference)
-* [Releases](https://github.com/fedarovich/qbittorrent-cli/releases)
+* [Downloads](https://github.com/fedarovich/qbittorrent-cli/releases)
