@@ -1,6 +1,6 @@
 # qBittorrent CLI packages
 
-qBittorrent CLI is a cross-platform application created using .Net Core 2.1, thus it can run on any platform .Net Core, .Net Framework or Mono supports.
+qBittorrent CLI is a cross-platform application created using .Net Core 2.1/3.1, thus it can run on any platform .Net Core, .Net Framework or Mono supports.
 
 There are three kinds of packages: **installer packages**, **platform-specific packages** and **platform-agnostic packages**.
 
@@ -27,7 +27,7 @@ The following platform-specific packages are provided at the moment:
 | qbt-win-x64-*version*.zip | [Windows 7 SP1 or later](Setup-Advanced-Windows) |   | ✓ |   |
 | qbt-linux-x64-*version*.tar.gz | [Linux](Setup-Advanced-Linux) |    | ✓ |   |
 | qbt-linux-arm-*version*.tar.gz | [Linux](Setup-Advanced-Linux) |    |   | ✓ |
-| qbt-osx-x64-*version*.tar.gz | [macOS 10.12 or later](Setup-Advanced-MacOSX) |    | ✓ |   |
+| qbt-osx-x64-*version*.tar.gz | [macOS 10.13 or later](Setup-Advanced-MacOSX) |    | ✓ |   |
 
 Platform-specific packages must be manually unpacked and installed. Click the links in the table above to get the detailed installation instructions for the corresponding platform.
 
@@ -40,6 +40,8 @@ Platform-agnostic packages are much more lightweight themselves but required .Ne
 | ------- | ---------------- |
 | qbt-netcore21-*version*.zip | .Net Core 2.1 or later |
 | qbt-netcore21-*version*.tar.gz | .Net Core 2.1 or later |
+| qbt-netcore31-*version*.zip | .Net Core 3.1 or later |
+| qbt-netcore31-*version*.tar.gz | .Net Core 3.1 or later |
 | qbt-netfx46-*version*.zip | **On Windows:** .Net Framework 4.6 or later (*included in Windows 10, available as a separate download for Windows 7 SP1 or later.*) <br/> **On Linux & Mac OS X:** [mono 5.4 or later](http://www.mono-project.com)  |
 
 Platform-specific packages must be manually unpacked and installed. Follow the [link](Setup-Advanced-PlatformAgnostic) to get the detailed installation instructions.
