@@ -15,7 +15,9 @@ qbt torrent list [options]
 | Option | Description |
 | ------ | ----------- |
 | `--verbose` | Displays verbose information. |
-| `--filter `*`<STATUS>`*` `<br/>`-f `*`<STATUS>`*` ` | Filter by status: all \| downloading \| completed \| paused \| active \| inactive |
+| `--filter `*`<STATUS>`*` `<br/>`-f `*`<STATUS>`*` ` | Filter by status:
+all \| downloading \| seeding \| completed \| paused \| resumed \| 
+active \| inactive \| errored \| stalled \| stalledDownloading \| stalledUploading |
 | `--category `*`<CATEGORY>`*` `<br/>`-c `*`<CATEGORY>`*` ` | Filter by category. |
 | `--sort `*`<PROPERTY>`*` `<br/>`-s `*`<PROPERTY>`*` ` | Sort by property. |
 | `--reverse`<br/>`-r` | Reverse the sort order. |

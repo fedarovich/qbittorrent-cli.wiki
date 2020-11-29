@@ -25,7 +25,7 @@ qbt category [options] [command]
 
 | Command | Aliases | Description |
 | ------- | ------  | ----------- |
-| [add](qbt-category-add) |  | Adds a new category. |
+| [add](qbt-category-add) | create | Adds a new category. |
 | [delete](qbt-category-delete) |  | Deletes one or several categories. |
 | [list](qbt-category-list) |  | Shows the category list. |
 | [set](qbt-category-set) |  | Changes category properties. Requires qBittorrent 4.1.3 or later. |

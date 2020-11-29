@@ -36,6 +36,7 @@ qbt torrent [options] [command]
 | [move](qbt-torrent-move) |  | Moves the downloaded files to the other folder. |
 | [options](qbt-torrent-options) |  | Sets torrent options. |
 | [pause](qbt-torrent-pause) |  | Pauses the specified torrent or all torrents. |
+| [peer](qbt-torrent-peer) |  | Manages torrent peers. |
 | [peers](qbt-torrent-peers) |  | Show the list of torrent peers. |
 | [pieces](qbt-torrent-pieces) |  | Shows the torrent pieces' hashes and states. |
 | [priority](qbt-torrent-priority) |  | Changes torrent priority. |
@@ -44,6 +45,7 @@ qbt torrent [options] [command]
 | [rename](qbt-torrent-rename) |  | Renames the torrent. |
 | [resume](qbt-torrent-resume) |  | Resumes the specified torrent or all torrents. |
 | [share](qbt-torrent-share) | sharing<br/>seeding | Manages torrent sharing limits. |
+| [tags](qbt-torrent-tags) | tag | Manages the torrent tags. |
 | [tracker](qbt-torrent-tracker) |  | Gets or adds torrent trackers. |
 | [web-seeds](qbt-torrent-web-seeds) | webseeds<br/>ws | Shows the torrent web seeds. |
 

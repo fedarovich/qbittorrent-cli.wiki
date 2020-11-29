@@ -9,6 +9,10 @@ Adds a new category.
 qbt category add [arguments] [options]
 ```
 
+```
+qbt category create [arguments] [options]
+```
+
 
 ### Arguments
 

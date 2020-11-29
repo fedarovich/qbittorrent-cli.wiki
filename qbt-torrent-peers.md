@@ -27,3 +27,5 @@ qbt torrent peers [arguments] [options]
 | `--ask-for-password` | Ask the user to enter a password in a secure way. |
 | `--help`<br/>`-h`<br/>`-?` | Show help information |
 
+### Details
+[DEPRECATED] Use "torrent peer list" instead.

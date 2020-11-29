@@ -14,7 +14,7 @@ qbt torrent reannounce [arguments] [options]
 
 | Argument | Description |
 | -------- | ----------- |
-| `<HASH|ALL>` | Full or partial torrent hash, or keyword ALL to resume all torrents. |
+| `<HASH|ALL>` | Full or partial torrent hash, or keyword ALL to reannounce all torrents. |
 
 
 ### Options

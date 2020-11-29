@@ -27,6 +27,7 @@ qbt torrent file [options] [command]
 | ------- | ------  | ----------- |
 | [list](qbt-torrent-file-list) |  | Gets the torrent contents. |
 | [priority](qbt-torrent-file-priority) |  | Gets or sets file priority. |
+| [rename](qbt-torrent-file-rename) |  | Renames the file. |
 
 
 Run `qbt torrent file [command] --help` for more information about a command.
