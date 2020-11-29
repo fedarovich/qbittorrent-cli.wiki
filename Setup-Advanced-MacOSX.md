@@ -2,8 +2,10 @@
 
 ## Supported macOS versions
 The following macOS versions are supported:
-+ 10.12 (Sierra)
 + 10.13 (High Sierra)
++ 10.14 (Mojave)
++ 10.15 (Catalina)
++ 11 (Big Sur)
 
 > It might be possible to run qBittorrent CLI on earlier Mac OS X versions using **mono** runtime and [platform-agnostics packages](Setup-Advanced-PlatformAgnostic).
 

@@ -1,10 +1,14 @@
 # Installing qBittorrent CLI on macOS
 ## Supported macOS Versions
 The following macOS versions are supported:
-+ 10.12 (Sierra)
 + 10.13 (High Sierra)
++ 10.14 (Mojave)
++ 10.15 (Catalina)
++ 11 (Big Sur)
 
 > It might be possible to run qBittorrent CLI on earlier Mac OS X versions using **mono** runtime and [platform-agnostics packages](Setup-Advanced-PlatformAgnostic).
+
+> The application package is not signed, so you have to override Gatekeeper settings on macOS 10.15 and newer.
 
 ## Getting Installation Package
 The installation package is a macOS Installer file with **.pkg** extensions. It is named in the following way:

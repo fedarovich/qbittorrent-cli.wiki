@@ -5,14 +5,14 @@ The following linux distributions and their derivatives are supported at moment:
 
 | Distro | Minimal version |
 | ------ | ------------- |
-| Ubuntu | 14.04 |
-| Linux Mint | 17 |
-| Debian | 8.7 |
+| Ubuntu | 16.04 |
+| Linux Mint | 18 |
+| Debian | 9 |
 | RHEL | 7 |
 | CentOS | 7 |
-| Fedora | 26 |
+| Fedora | 31 |
 | Oracle Linux | 7 |
-| openSUSE | 42.2 |
+| openSUSE | 15 |
 | SLES | 12 SP 2 |
 
 Note that is still quite possible that the application might run on other distros.
@@ -24,38 +24,33 @@ Note that is still quite possible that the application might run on other distro
 ## Installing prerequisites
 Some packages must be installed before running qBittorrent CLI. Please, see the corresponding chapter for your distribution:
 * Debian-based
-  * [Debian 8.x](#debian-8x)
   * [Debian 9.x](#debian-9x)
-  * [Linux Mint 17](#linux-mint-17)
+  * [Debian 10.x](#debian-10x)
   * [Linux Mint 18](#linux-mint-18)
-  * [Ubuntu 14.04](#ubuntu-1404)
+  * [Linux Mint 19](#linux-mint-19)
+  * [Linux Mint 20](#linux-mint-20)
   * [Ubuntu 16.04](#ubuntu-1604)
   * [Ubuntu 17.10](#ubuntu-1710)
   * [Ubuntu 18.04](#ubuntu-1804)
+  * [Ubuntu 20.04](#ubuntu-2004)
+  * [Ubuntu 20.10](#ubuntu-2010)
 * Red Hat-based
   * [CentOS 7](#centos-7)
-  * [Fedora 26 or later](#fedora-26-or-later)
+  * [Fedora 26 or later](#fedora-31-or-later)
 * SuSE-based
-  * [openSUSE Leap 42.3](#opensuse-leap-423)
   * [openSUSE Leap 15](#opensuse-leap-15)
-
-### Debian 8.x
-Run the following commands:
-```bash
-su -c 'apt install libssl1.0.0 libicu52'
-```
+  * [openSUSE Leap 15](#opensuse-tumbleweed)
 
 ### Debian 9.x
 Run the following commands:
 ```bash
-su -c 'apt install libssl1.0.2 libicu57'
+su -c 'apt install libssl1.1 libicu57'
 ```
 
-### Linux Mint 17
+### Debian 10.x
 Run the following commands:
 ```bash
-sudo apt update
-sudo apt install libssl1.0.0 libicu52
+su -c 'apt install libssl1.1 libicu63'
 ```
 
 ### Linux Mint 18
@@ -65,11 +60,18 @@ sudo apt update
 sudo apt install libssl1.0.0 libicu55
 ```
 
-### Ubuntu 14.04
+### Linux Mint 19
 Run the following commands:
 ```bash
 sudo apt update
-sudo apt install libssl1.0.0 libicu52
+sudo apt install libssl1.1 libicu60
+```
+
+### Linux Mint 20
+Run the following commands:
+```bash
+sudo apt update
+sudo apt install libssl1.1 libicu66
 ```
 
 ### Ubuntu 16.04
@@ -90,7 +92,21 @@ sudo apt install libssl1.0.0 libicu57
 Run the following commands:
 ```bash
 sudo apt update
-sudo apt install libssl1.0.0 libicu60
+sudo apt install libssl1.1 libicu60
+```
+
+### Ubuntu 20.04
+Run the following commands:
+```bash
+sudo apt update
+sudo apt install libssl1.1 libicu66
+```
+
+### Ubuntu 20.10
+Run the following commands:
+```bash
+sudo apt update
+sudo apt install libssl1.1 libicu67
 ```
 
 ### CentOS 7
@@ -99,22 +115,22 @@ Run the following commands:
 su -c 'yum install openssl-libs libicu'
 ```
 
-### Fedora 26 or later
+### Fedora 31 or later
 The required libraries are typically preinstalled, but you should run the following command to ensure they really are:
 ```bash
-su -c 'dnf install openssl-libs compat-openssl10 libicu'
-```
-
-### openSUSE Leap 42.3
-Run the following commands:
-```bash
-sudo zypper install libssl43 libicu
+su -c 'dnf install openssl-libs libicu'
 ```
 
 ### openSUSE Leap 15
 Run the following commands:
 ```bash
 sudo zypper install libssl45 libicu
+```
+
+### openSUSE Tumbleweed
+Run the following commands:
+```bash
+sudo zypper install libssl48 libicu
 ```
 
 ## Installing qBittorrent CLI

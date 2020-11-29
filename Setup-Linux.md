@@ -4,12 +4,12 @@ The following linux distributions and their derivatives are supported at moment:
 
 | Distro | Minimal version |
 | ------ | ------------- |
-| Ubuntu | 14.04 |
-| Linux Mint | 17 |
-| Debian | 8.7 |
+| Ubuntu | 16.04 |
+| Linux Mint | 18 |
+| Debian | 9 |
 | CentOS | 7 |
-| Fedora | 26 |
-| openSUSE Leap | 42.3 |
+| Fedora | 31 |
+| openSUSE | 15 |
 
 **Only x64 (aka x86-64, aka AMD64), ARM and ARM64 platforms are currently supported.**
 
@@ -66,6 +66,11 @@ wget -qO- https://bintray.com/user/downloadSubjectPublicKey?username=fedarovich 
 sudo mv qbittorrent-cli.asc.gpg /etc/apt/trusted.gpg.d/
 ```
 #### Step 2. Add qBittorrent CLI repository.
+##### Ubuntu 20.04 (focal), Ubuntu 20.10 (groovy), Mint 20.*x*
+```bash
+wget -q https://repos.fedarovich.com/ubuntu/focal/qbittorrent-cli.list
+sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
+```
 ##### Ubuntu 19.04 (disco)
 ```bash
 wget -q https://repos.fedarovich.com/ubuntu/disco/qbittorrent-cli.list
@@ -86,11 +91,6 @@ sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
 wget -q https://repos.fedarovich.com/ubuntu/xenial/qbittorrent-cli.list
 sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
 ```
-##### Ubuntu 14.04 (trusty), Mint 17.*x*
-```bash
-wget -q https://repos.fedarovich.com/ubuntu/trusty/qbittorrent-cli.list
-sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
-```
 
 #### Step 3. Install qBittorrent CLI
 ```bash
@@ -108,10 +108,6 @@ sudo zypper ar -cf -r https://repos.fedarovich.com/opensuse/tw/qbittorrent-cli.r
 ```bash
 sudo zypper ar -cf -r https://repos.fedarovich.com/opensuse/15/qbittorrent-cli.repo
 ```
-##### openSUSE Leap 42.*x*
-```bash
-sudo zypper ar -cf -t YUM -r https://repos.fedarovich.com/opensuse/42/qbittorrent-cli.repo
-```
 
 #### Step 2. Install qBittorrent CLI
 ```bash
@@ -121,25 +117,17 @@ sudo zypper install qbittorrent-cli
 
 ### Fedora
 #### Step 1. Add qBittorrent CLI repository.
-##### Fedora 30
+##### Fedora 33
 ```bash
-sudo dnf config-manager --add-repo https://repos.fedarovich.com/fedora/30/qbittorrent-cli.repo
+sudo dnf config-manager --add-repo https://repos.fedarovich.com/fedora/33/qbittorrent-cli.repo
 ```
-##### Fedora 29
+##### Fedora 32
 ```bash
-sudo dnf config-manager --add-repo https://repos.fedarovich.com/fedora/29/qbittorrent-cli.repo
+sudo dnf config-manager --add-repo https://repos.fedarovich.com/fedora/32/qbittorrent-cli.repo
 ```
-##### Fedora 28
+##### Fedora 31
 ```bash
-sudo dnf config-manager --add-repo https://repos.fedarovich.com/fedora/28/qbittorrent-cli.repo
-```
-##### Fedora 27
-```bash
-sudo dnf config-manager --add-repo https://repos.fedarovich.com/fedora/27/qbittorrent-cli.repo
-```
-##### Fedora 26
-```bash
-sudo dnf config-manager --add-repo https://repos.fedarovich.com/fedora/26/qbittorrent-cli.repo
+sudo dnf config-manager --add-repo https://repos.fedarovich.com/fedora/31/qbittorrent-cli.repo
 ```
 
 #### Step 2. Install qBittorrent CLI
