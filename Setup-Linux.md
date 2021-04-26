@@ -31,8 +31,7 @@ sudo apt install apt-transport-https ca-certificates
 ```
 #### Step 2. Download and install the gpg key for the qBittorrent CLI repository.
 ```bash
-wget -qO- https://bintray.com/user/downloadSubjectPublicKey?username=fedarovich | gpg --dearmor > qbittorrent-cli.asc.gpg
-sudo mv qbittorrent-cli.asc.gpg /etc/apt/trusted.gpg.d/
+wget -qO- 'https://dl.cloudsmith.io/public/qbittorrent-cli/qbittorrent-cli/gpg.F8756541ADDA2B7D.key' | sudo apt-key add -
 ```
 
 #### Step 3. Add qBittorrent CLI repository.
@@ -57,8 +56,7 @@ sudo apt install qbittorrent-cli
 ### Ubuntu, Mint
 #### Step 1. Download and install the gpg key for the qBittorrent CLI repository.
 ```bash
-wget -qO- https://bintray.com/user/downloadSubjectPublicKey?username=fedarovich | gpg --dearmor > qbittorrent-cli.asc.gpg
-sudo mv qbittorrent-cli.asc.gpg /etc/apt/trusted.gpg.d/
+wget -qO- 'https://dl.cloudsmith.io/public/qbittorrent-cli/qbittorrent-cli/gpg.F8756541ADDA2B7D.key' | sudo apt-key add -
 ```
 #### Step 2. Add qBittorrent CLI repository.
 ##### Ubuntu 21.04 (hirsute)
