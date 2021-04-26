@@ -8,8 +8,8 @@ The following linux distributions and their derivatives are supported at moment:
 | Linux Mint | 18 |
 | Debian | 9 |
 | CentOS | 7 |
-| Fedora | 31 |
-| openSUSE | 15 |
+| Fedora | 32 |
+| openSUSE | 15.2 |
 
 **Only x64 (aka x86-64, aka AMD64), ARM and ARM64 platforms are currently supported.**
 
@@ -21,7 +21,7 @@ The installation process is different for the different distributions. Please, f
 + [Ubuntu, Mint](#ubuntu-mint)
 + [openSUSE](#opensuse)
 + [Fedora](#fedora)
-+ [CentOS](#centos)
++ [CentOS](#rhelcentosoracle-linux)
 
 ### Debian
 #### Step 1. Install prerequisites.
@@ -96,10 +96,12 @@ sudo apt install qbittorrent-cli
 ##### openSUSE Tumbleweed
 ```bash
 sudo zypper ar -cf -r https://repos.fedarovich.com/opensuse/tw/qbittorrent-cli.repo
+sudo zypper --gpg-auto-import-keys refresh qbittorrent-cli-qbittorrent-cli qbittorrent -cli-qbittorrent-cli-source
 ```
 ##### openSUSE Leap 15
 ```bash
 sudo zypper ar -cf -r https://repos.fedarovich.com/opensuse/15/qbittorrent-cli.repo
+sudo zypper --gpg-auto-import-keys refresh qbittorrent-cli-qbittorrent-cli qbittorrent -cli-qbittorrent-cli-source
 ```
 
 #### Step 2. Install qBittorrent CLI
@@ -129,10 +131,17 @@ sudo dnf install qbittorrent-cli
 ```
 
 
-### CentOS
+### RHEL/CentOS/Oracle Linux
 #### Step 1. Add qBittorrent CLI repository.
-##### CentOS 7
+##### RHEL 8.x/CentOS 8/Oracle Linux 8.x
 ```bash
+sudo rpm --import 'https://dl.cloudsmith.io/public/qbittorrent-cli/qbittorrent-cli/gpg.F8756541ADDA2B7D.key'
+curl https://repos.fedarovich.com/centos/8/qbittorrent-cli.repo -o qbittorrent-cli.repo
+sudo mv qbittorrent-cli.repo /etc/yum.repos.d/
+```
+##### RHEL 7.x/CentOS 7/Oracle Linux 7.x
+```bash
+sudo rpm --import 'https://dl.cloudsmith.io/public/qbittorrent-cli/qbittorrent-cli/gpg.F8756541ADDA2B7D.key'
 curl https://repos.fedarovich.com/centos/7/qbittorrent-cli.repo -o qbittorrent-cli.repo
 sudo mv qbittorrent-cli.repo /etc/yum.repos.d/
 ```
