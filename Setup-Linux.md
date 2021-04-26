@@ -46,11 +46,6 @@ sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
 wget -q https://repos.fedarovich.com/debian/stretch/qbittorrent-cli.list
 sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
 ```
-##### Debian 8.*x* (jessie)
-```bash
-wget -q https://repos.fedarovich.com/debian/jessie/qbittorrent-cli.list
-sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
-```
 
 #### Step 4. Install qBittorrent CLI
 ```bash
@@ -66,24 +61,24 @@ wget -qO- https://bintray.com/user/downloadSubjectPublicKey?username=fedarovich 
 sudo mv qbittorrent-cli.asc.gpg /etc/apt/trusted.gpg.d/
 ```
 #### Step 2. Add qBittorrent CLI repository.
-##### Ubuntu 20.04 (focal), Ubuntu 20.10 (groovy), Mint 20.*x*
+##### Ubuntu 21.04 (hirsute)
+```bash
+wget -q https://repos.fedarovich.com/ubuntu/hirsute/qbittorrent-cli.list
+sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
+```
+##### Ubuntu 20.10 (groovy)
+```bash
+wget -q https://repos.fedarovich.com/ubuntu/groovy/qbittorrent-cli.list
+sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
+```
+##### Ubuntu 20.04 (focal), Mint 20.*x*
 ```bash
 wget -q https://repos.fedarovich.com/ubuntu/focal/qbittorrent-cli.list
 sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
 ```
-##### Ubuntu 19.04 (disco)
-```bash
-wget -q https://repos.fedarovich.com/ubuntu/disco/qbittorrent-cli.list
-sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
-```
-##### Ubuntu 18.04 (bionic), Ubuntu 18.10 (cosmic), Mint 19.*x*
+##### Ubuntu 18.04 (bionic), Mint 19.*x*
 ```bash
 wget -q https://repos.fedarovich.com/ubuntu/bionic/qbittorrent-cli.list
-sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
-```
-##### Ubuntu 17.10 (artful)
-```bash
-wget -q https://repos.fedarovich.com/ubuntu/artful/qbittorrent-cli.list
 sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
 ```
 ##### Ubuntu 16.04 (xenial), Mint 18.*x*
