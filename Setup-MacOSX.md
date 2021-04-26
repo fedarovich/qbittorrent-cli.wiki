@@ -19,10 +19,7 @@ where *`<version>`* is the version of the package.
 
 For example the package of version 1.0.0.0 will have name `qbittorrent-cli-1.0.0.0.pkg`.
 
-You can download the installation package either from BinTray **(recommended)** or Github Releases page:
-
-[ ![bintray](https://api.bintray.com/packages/fedarovich/qbittorrent-cli-mac/qbittorrent-cli/images/download.svg) ](https://bintray.com/fedarovich/qbittorrent-cli-mac/qbittorrent-cli/_latestVersion#files)
-[https://bintray.com/fedarovich/qbittorrent-cli-mac/qbittorrent-cli/_latestVersion#files](https://bintray.com/fedarovich/qbittorrent-cli-mac/qbittorrent-cli/_latestVersion#files)
+You can download the installation package either from Github Releases page:
 
 [![github](https://img.shields.io/badge/github-releases-blue.svg?logo=github)](https://github.com/fedarovich/qbittorrent-cli/releases) [https://github.com/fedarovich/qbittorrent-cli/releases](https://github.com/fedarovich/qbittorrent-cli/releases)
 
