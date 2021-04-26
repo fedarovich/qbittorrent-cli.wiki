@@ -21,9 +21,7 @@ The installation package is a Windows installer file with **.msi** extensions. I
 
 For example 32-bit package of version 1.0.0.0 will have name `qbittorrent-cli-1.0.0.0-x86.msi`.
 
-You can download the installation package either from BinTray **(recommended)** or Github Releases page:
-
-[![bitray](https://api.bintray.com/packages/fedarovich/qbittorrent-cli-windows/qbittorrent-cli/images/download.svg)](https://bintray.com/fedarovich/qbittorrent-cli-windows/qbittorrent-cli/_latestVersion#files) [https://bintray.com/fedarovich/qbittorrent-cli-windows/qbittorrent-cli/_latestVersion#files](https://bintray.com/fedarovich/qbittorrent-cli-windows/qbittorrent-cli/_latestVersion#files)
+You can download the installation package either from or Github Releases page:
 
 [![github](https://img.shields.io/badge/github-releases-blue.svg?logo=github)](https://github.com/fedarovich/qbittorrent-cli/releases) [https://github.com/fedarovich/qbittorrent-cli/releases](https://github.com/fedarovich/qbittorrent-cli/releases)
 
