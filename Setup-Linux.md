@@ -35,6 +35,11 @@ wget -qO- 'https://dl.cloudsmith.io/public/qbittorrent-cli/qbittorrent-cli/gpg.F
 ```
 
 #### Step 3. Add qBittorrent CLI repository.
+##### Debian 11.*x* (bullseye)
+```bash
+wget -q https://repos.fedarovich.com/debian/bullseye/qbittorrent-cli.list
+sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
+```
 ##### Debian 10.*x* (buster)
 ```bash
 wget -q https://repos.fedarovich.com/debian/buster/qbittorrent-cli.list
@@ -59,6 +64,16 @@ sudo apt install qbittorrent-cli
 wget -qO- 'https://dl.cloudsmith.io/public/qbittorrent-cli/qbittorrent-cli/gpg.F8756541ADDA2B7D.key' | sudo apt-key add -
 ```
 #### Step 2. Add qBittorrent CLI repository.
+##### Ubuntu 22.04 (jammy)
+```bash
+wget -q https://repos.fedarovich.com/ubuntu/jammy/qbittorrent-cli.list
+sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
+```
+##### Ubuntu 21.10 (impish)
+```bash
+wget -q https://repos.fedarovich.com/ubuntu/impish/qbittorrent-cli.list
+sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
+```
 ##### Ubuntu 21.04 (hirsute)
 ```bash
 wget -q https://repos.fedarovich.com/ubuntu/hirsute/qbittorrent-cli.list
