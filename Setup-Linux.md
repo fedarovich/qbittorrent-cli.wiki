@@ -10,6 +10,7 @@ The following linux distributions and their derivatives are supported at moment:
 | RHEL/CentOS/Oracle Linux | 7 |
 | Fedora | 32 |
 | openSUSE | 15.2 |
+| Alpine | 3.12 |
 
 **Only x64 (aka x86-64, aka AMD64), ARM and ARM64 platforms are currently supported.**
 
@@ -22,6 +23,7 @@ The installation process is different for the different distributions. Please, f
 + [openSUSE](#opensuse)
 + [Fedora](#fedora)
 + [RHEL/CentOS/Oracle Linux](#rhelcentosoracle-linux)
++ [Alpine](#alpine)
 
 ### Debian
 #### Step 1. Install prerequisites.
@@ -167,4 +169,40 @@ sudo mv qbittorrent-cli.repo /etc/yum.repos.d/
 #### Step 2. Install qBittorrent CLI
 ```bash
 sudo yum install qbittorrent-cli
+```
+
+### Alpine
+At the moment no APK packages are provided for Alpine, so the installation must be done manually.
+
+#### Step 1. Use `su` to get the root permissions
+Run `su` to get the root permissions:
+```bash
+su
+```
+
+#### Step 2. Install the prerequisites
+```bash
+apk add icu-libs krb5-libs libgcc libintl libssl1.1 libstdc++ zlib
+```
+
+#### Step 3. Download the Archive
+Open https://github.com/fedarovich/qbittorrent-cli/releases/latest, find the archive named qbt-linux-**alpine**-_architecture_-_version_.tar.gz where _architecture_ is your CPU architecture (x64/arm/arm64) and copy its URL.
+
+Download the archive to your home directory (replace URL_YOU_COPIED with the actual URL):
+```bash
+wget URL_YOU_COPIED
+```
+
+#### Step 4. Unpack the archive and create symbolic link
+Replace ARCHIVE_NAME with the actual name of the archive you have downloaded:
+```bash
+mkdir /usr/lib/qbittorrent-cli
+tar -zxf ARCHIVE_NAME -C /usr/lib/qbittorrent-cli
+chmod a+x /usr/lib/qbittorrent-cli/qbt
+ln -sf /usr/lib/qbittorrent-cli/qbt /usr/bin/qbt
+```
+
+#### Step 5. Exit the root session
+```bash
+exit
 ```
