@@ -66,6 +66,21 @@ sudo apt install qbittorrent-cli
 wget -qO- 'https://dl.cloudsmith.io/public/qbittorrent-cli/qbittorrent-cli/gpg.F8756541ADDA2B7D.key' | sudo apt-key add -
 ```
 #### Step 2. Add qBittorrent CLI repository.
+##### Ubuntu 24.04 (noble)
+```bash
+wget -q https://repos.fedarovich.com/ubuntu/noble/qbittorrent-cli.list
+sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
+```
+##### Ubuntu 23.10 (mantic)
+```bash
+wget -q https://repos.fedarovich.com/ubuntu/mantic/qbittorrent-cli.list
+sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
+```
+##### Ubuntu 23.04 (lunar)
+```bash
+wget -q https://repos.fedarovich.com/ubuntu/lunar/qbittorrent-cli.list
+sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
+```
 ##### Ubuntu 22.10 (kinetic)
 ```bash
 wget -q https://repos.fedarovich.com/ubuntu/kinetic/qbittorrent-cli.list
