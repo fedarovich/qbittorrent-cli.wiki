@@ -37,6 +37,11 @@ wget -qO- 'https://dl.cloudsmith.io/public/qbittorrent-cli/qbittorrent-cli/gpg.F
 ```
 
 #### Step 3. Add qBittorrent CLI repository.
+##### Debian 12.*x* (bookworm)
+```bash
+wget -q https://repos.fedarovich.com/debian/bookworm/qbittorrent-cli.list
+sudo mv qbittorrent-cli.list /etc/apt/sources.list.d/
+```
 ##### Debian 11.*x* (bullseye)
 ```bash
 wget -q https://repos.fedarovich.com/debian/bullseye/qbittorrent-cli.list
